@@ -12,7 +12,27 @@ export function ReaderGuide({guideKey,locale}:{guideKey:GuideKey;locale:Locale})
  return <article className="reader-guide page-shell"><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(readerSchema(guideKey,locale)).replace(/</g,'\u003c')}}/>
  <nav className="breadcrumbs" aria-label={en?'Breadcrumb':'パンくず'}><Link href={path('/')}>{en?'Home':'TOP'}</Link><span>/</span><Link href={path('/guides/')}>{en?'Guides':'ガイド'}</Link><span>/</span><span aria-current="page">{c.title}</span></nav>
  <header><p className="eyebrow">Living with Enough · Practical guide</p><h1>{c.title}</h1><p>{c.lead}</p><p className="small">{en?'By Living with Enough · Information checked: ':'Living with Enough 編集 · 情報確認日：'}<time dateTime={editorialCheckedAt}>{editorialCheckedAt}</time></p><p className="reader-disclosure">{en?'Advertising: links to existing product pages or marked services may lead to affiliate advertising. We may earn a commission. No hands-on testing is claimed.':'広告について：既存商品ページやPR表示のサービスにはアフィリエイト広告が含まれ、当サイトに報酬が発生する場合があります。実使用レビューではありません。'} <Link href={path('/affiliate-disclosure/')}>{en?'Disclosure and analytics settings':'広告・解析設定'}</Link></p></header>
- {guideKey==='moving'&&<nav className="reader-goals" aria-label={en?'Choose your purpose':'目的から選ぶ'}>{[['sell',en?'Still useful → resale':'まだ使える・価値がありそう → 買取'],['dispose',en?'Waste → municipal disposal':'壊れている・廃棄したい → 正規の処分'],['store',en?'Need it later → storage':'また使う予定がある → 保管'],['help',en?'Need cleaning help → services':'掃除を手伝ってほしい → サービス']].map(([id,label])=><a key={id} href={'#'+id}>{label}</a>)}</nav>}
+ {guideKey==='moving'&&<section className="reader-route" aria-labelledby="reader-route-title">
+ <h2 id="reader-route-title">{en?'Which situation sounds like yours?':'あなたの状況はどれですか？'}</h2>
+ <p>{en?'You do not need to decide everything at once. Start with the free or lower-cost route, and compare a paid service only when a deadline, volume or carrying items out makes the simple route difficult.':'全部を一度に決める必要はありません。まずは無料・安い方法から確認し、有料サービスは期限・量・搬出で困る場合の選択肢として比べます。'}</p>
+ <nav className="reader-goals" aria-label={en?'Choose your situation':'状況から選ぶ'}>
+ {([
+  ['sell',en?'Still useful and may have value':'まだ使える物を売りたい',en?'Check accepted categories first, then ask for a resale valuation.':'楽器・オーディオ・ブランド品など、対象品目を確認して買取へ。'],
+  ['dispose',en?'Municipal oversized garbage may work':'自治体の粗大ごみで間に合いそう',en?'Check the item, size, fee and booking date on your municipality website.':'品目・寸法・手数料・予約日を、住んでいる市区町村の公式案内で確認。'],
+  ['dispose',en?'Move-out is near, or there is too much to carry':'退去日が近い・量が多い・搬出できない',en?'If the municipal route will not work in time, compare estimates only after checking household-waste permission or commission.':'自治体で間に合わない場合だけ、一般廃棄物の許可・委託を確認したうえで見積りを比較。'],
+  ['store',en?'You will use it again and want to store it':'また使う物を預けたい',en?'Store only items with a planned use date, after comparing the total cost and return date.':'使う日を決められる物だけ、保管の総額と返却日を比べてから預ける。'],
+  ['help',en?'You want help with cleaning':'掃除を手伝ってほしい',en?'Cleaning is separate from waste collection. Confirm the scope and total price first.':'ごみ回収とは別です。作業範囲と総額を確認してから予約。']
+ ] as const).map(([id,title,description])=><a key={title} href={'#'+id}><strong>{title}</strong><span>{description}</span></a>)}
+ </nav>
+ <div className="reader-route-days">
+ <p><strong>{en?'Your move-out date changes the order.':'退去日までの日数でも、順番が変わります。'}</strong></p>
+ <ul>
+ <li><strong>{en?'14 days or more: ':'14日以上ある：'}</strong>{en?'run resale valuations and the municipal booking in parallel.':'買取の査定と、自治体の粗大ごみ予約を並行して進める。'}</li>
+ <li><strong>{en?'7 to 13 days: ':'7〜13日：'}</strong>{en?'check municipal availability first and keep a backup if resale does not work out.':'自治体の空きを先に確認し、買取が成立しない場合の代替案を用意する。'}</li>
+ <li><strong>{en?'6 days or less: ':'6日以内：'}</strong>{en?'check municipal and retailer take-back options immediately; compare permitted collectors only if those routes cannot meet the date.':'自治体・販売店引取りの可否をすぐ確認し、間に合わない場合だけ許可業者や一括見積りを比較する。'}</li>
+ </ul>
+ </div>
+ </section>}
  <nav className="reader-contents" aria-label={en?'Contents':'目次'}><h2>{en?'In this guide':'このページの内容'}</h2><ul>{c.sections.map(s=><li key={s.id}><a href={'#'+s.id}>{s.title}</a></li>)}{ids.length>0&&<li><a href="#selected-products">{en?'Selected product comparisons':'役割から選ぶ商品候補'}</a></li>}</ul></nav>
  <div className="reader-body">{c.sections.map(s=><section id={s.id} key={s.id}><h2>{s.title}</h2>{s.paragraphs.map(p=><p key={p}>{p}</p>)}{s.bullets.length>0&&<ul>{s.bullets.map(p=><li key={p}>{p}</li>)}</ul>}{s.links.length>0&&<ul className="reader-sources">{s.links.map(l=><li key={l.href}><a href={l.href}>{l.label}</a></li>)}</ul>}
  {guideKey==='moving'&&s.id==='sell'&&<ServiceOptions locale={locale} kind="sell"/>}
