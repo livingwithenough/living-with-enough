@@ -57,13 +57,13 @@ test('rendered article discloses advertising and links only to existing detail p
  assert.ok(!html.includes('href="/en/guides/"'));
 });
 
-test('guide metadata and sitemap add one English-only canonical while preserving the existing 58 URLs',()=>{
+test('guide metadata and sitemap add one English-only canonical while preserving the existing URLs',()=>{
  const metadata=load(pagePath).metadata;
  assert.equal(metadata.title,furnitureGuide.title);assert.equal(metadata.description,furnitureGuide.description);
  assert.equal(metadata.alternates.canonical,'https://living-with-enough.pages.dev'+furnitureGuide.path);
  assert.equal(Object.keys(metadata.alternates.languages).length,0);assert.equal(metadata.robots.index,true);
  const sitemap=load('src/app/sitemap.ts').default();
- assert.equal(sitemap.length,67);assert.equal(new Set(sitemap.map((p:any)=>p.url)).size,67);
+ assert.equal(sitemap.length,69);assert.equal(new Set(sitemap.map((p:any)=>p.url)).size,69);
  for(const path of ['/','/audit/','/products/','/about/','/affiliate-disclosure/',...products.map(p=>`/products/${p.id}/`)]){
   for(const prefix of ['','/en']){const entry=sitemap.find((p:any)=>p.url==='https://living-with-enough.pages.dev'+prefix+path);assert.ok(entry);assert.equal(Object.keys(entry.alternates.languages).length,3);}
  }

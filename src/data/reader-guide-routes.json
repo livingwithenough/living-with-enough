@@ -10,5 +10,9 @@
   "objects": {
     "ja": "/guides/japanese-everyday-objects/",
     "en": "/en/guides/japanese-everyday-objects/"
+  },
+  "oversized": {
+    "ja": "/guides/oversized-garbage-move-out-deadline/",
+    "en": "/en/guides/oversized-garbage-move-out-deadline/"
   }
 }

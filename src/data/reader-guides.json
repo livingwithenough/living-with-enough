@@ -12,6 +12,10 @@
     "objects": {
       "ja": "/guides/japanese-everyday-objects/",
       "en": "/en/guides/japanese-everyday-objects/"
+    },
+    "oversized": {
+      "ja": "/guides/oversized-garbage-move-out-deadline/",
+      "en": "/en/guides/oversized-garbage-move-out-deadline/"
     }
   },
   "content": {
@@ -624,6 +628,208 @@
           }
         ]
       }
+    },
+    "oversized": {
+      "ja": {
+        "title": "粗大ごみの予約が退去日に間に合わないときの選択肢",
+        "description": "退去日が近いのに自治体の粗大ごみ収集予約が間に合わないときの進め方。自治体・売る・譲るを先に確認し、期限・量・搬出で困る場合だけ許可業者や一括見積り、保管を比べる順番を整理します。",
+        "lead": "退去日が近いのに、粗大ごみの収集予約が間に合わない。そんなときは、慌てて業者に電話する前に、まず「あと何日あるか」と「何を、どこから運び出すか」を分けて考えると、選べる方法がはっきりします。",
+        "sections": [
+          {
+            "id": "first-check",
+            "title": "1. まず確認すること（5分）",
+            "paragraphs": [
+              "まだ使える物を売ることと、ごみを処分することは別の手続きです。仕分けを先にすると、回収を頼む量そのものが減ります。",
+              "まず全体像をつかみたい方は、引っ越し前の不用品整理ガイドもあわせてご覧ください。"
+            ],
+            "bullets": [
+              "退去日と、鍵を返す日時",
+              "処分したい物の品目・サイズ・個数",
+              "エレベーターの有無、階段の幅、搬出経路",
+              "まだ使える物（売れる・譲れる物）と、ごみとして処分する物の仕分け"
+            ],
+            "links": [
+              {
+                "label": "引っ越し前の不用品整理：売る・処分する・預けるの選び方",
+                "href": "/guides/moving-and-unwanted-items/"
+              }
+            ]
+          },
+          {
+            "id": "municipality",
+            "title": "2. 自治体で間に合わせる方法を先に確認する",
+            "paragraphs": [],
+            "bullets": [
+              "住んでいる市区町村の公式案内で、品目・寸法・手数料・予約方法を確認する",
+              "収集日が間に合わない場合、自治体施設への持ち込みができるか確認する（可否・予約・受付時間は自治体ごとに異なります）",
+              "家電リサイクル法の対象品目（エアコン、テレビ、冷蔵庫・冷凍庫、洗濯機・衣類乾燥機）は粗大ごみとは別の手続きになるため、販売店引取りや指定引取場所の案内を確認する"
+            ],
+            "links": []
+          },
+          {
+            "id": "sell-or-give",
+            "title": "3. 売る・譲るで量を減らす",
+            "paragraphs": [],
+            "bullets": [
+              "対象品目が合えば買取査定を並行して進める",
+              "譲る場合は、受け渡し日時が退去日に間に合うか先に決める",
+              "売れなかった場合の代替案（自治体／回収）を用意しておく"
+            ],
+            "links": []
+          },
+          {
+            "id": "days-left",
+            "title": "4. 退去日までの日数で順番を変える",
+            "paragraphs": [],
+            "bullets": [
+              "14日以上ある：買取査定と自治体の粗大ごみ予約を並行して進める",
+              "7〜13日：自治体の空きを先に確認し、買取が成立しない場合の代替案を用意する",
+              "6日以内：自治体・販売店引取りの可否をすぐ確認し、間に合わない場合だけ許可業者や一括見積りを比較する"
+            ],
+            "links": []
+          },
+          {
+            "id": "paid-service",
+            "title": "5. 有料サービスを使う場合の比べ方",
+            "paragraphs": [
+              "家庭ごみの回収には、市区町村の一般廃棄物処理業許可または委託が関係します。産業廃棄物許可や古物商許可だけでは家庭ごみを回収できません。見積りを比べるときは、次の点を確認してください。",
+              "期限や量、搬出で困る場合は、複数業者の無料見積りを比べてから決める方法があります。対応エリア外の場合は申込みが受け付けられないこともあるため、まず対象地域かを確認してください。"
+            ],
+            "bullets": [
+              "一般廃棄物処理業許可または自治体からの委託の有無",
+              "見積り金額に含まれる作業範囲（搬出、積み込み、処分費）",
+              "追加料金が発生する条件",
+              "キャンセル料と、キャンセルできる期限",
+              "作業日時の確定方法と、退去日に間に合うか"
+            ],
+            "links": []
+          },
+          {
+            "id": "storage",
+            "title": "6. 預けるという選択肢",
+            "paragraphs": [
+              "捨てるか迷う物、使う日が決まっている物は、無理に処分せず保管も比べられます。月額だけでなく、初期費用、管理費、運搬、最低利用期間、解約まで含めた総額で比べてください。"
+            ],
+            "bullets": [],
+            "links": []
+          },
+          {
+            "id": "summary",
+            "title": "まとめ",
+            "paragraphs": [
+              "順番は、自治体で間に合うか、売る・譲るで減らせるか、それでも期限や搬出で困る場合だけ有料サービスを比べる、です。退去日から逆算して、今日できる確認から進めてください。",
+              "全体の仕分けは引っ越し前の不用品整理ガイドにまとめています。"
+            ],
+            "bullets": [],
+            "links": [
+              {
+                "label": "引っ越し前の不用品整理ガイド",
+                "href": "/guides/moving-and-unwanted-items/"
+              }
+            ]
+          }
+        ]
+      },
+      "en": {
+        "title": "When the Oversized Garbage Booking Will Not Make Your Move-Out Date",
+        "description": "What to do when your move-out date is near and the municipal oversized garbage collection cannot be booked in time: check the municipality, selling and giving away first, and compare permitted collectors, estimates or storage only when the deadline, volume or carrying items out is the problem.",
+        "lead": "Your move-out date is close, but the oversized garbage collection cannot be booked in time. Before calling a company in a hurry, separate two questions: how many days are left, and what has to be carried out from where. The workable options become much clearer.",
+        "sections": [
+          {
+            "id": "first-check",
+            "title": "1. Check these first (5 minutes)",
+            "paragraphs": [
+              "Selling something still usable and disposing of waste are separate procedures. Sorting first reduces the amount you need collected at all.",
+              "For the overall picture, see our guide to sorting unwanted items before a move."
+            ],
+            "bullets": [
+              "Your move-out date and the time you return the keys",
+              "The items, sizes and quantities to dispose of",
+              "Whether there is an elevator, the stair width and the carrying route",
+              "Sorting still-usable items (to sell or give away) from items to dispose of as waste"
+            ],
+            "links": [
+              {
+                "label": "How to Dispose of Furniture and Unwanted Items in Japan",
+                "href": "/en/guides/dispose-furniture-japan/"
+              }
+            ]
+          },
+          {
+            "id": "municipality",
+            "title": "2. Check the municipal route first",
+            "paragraphs": [],
+            "bullets": [
+              "Check the item, dimensions, fee and booking method in your municipality’s official guidance",
+              "If the collection date is too late, check whether you can bring items to a municipal facility yourself (availability, booking and reception hours differ by municipality)",
+              "Items covered by the Home Appliance Recycling Law (air conditioners, TVs, refrigerators/freezers, washing machines and clothes dryers) follow a separate procedure from oversized garbage, so check retailer take-back or designated drop-off guidance"
+            ],
+            "links": []
+          },
+          {
+            "id": "sell-or-give",
+            "title": "3. Reduce the volume by selling or giving away",
+            "paragraphs": [],
+            "bullets": [
+              "If the category fits, run resale valuations in parallel",
+              "If giving items away, fix the handover date first and check it meets your move-out date",
+              "Keep a backup (municipality or collection) in case items do not sell"
+            ],
+            "links": []
+          },
+          {
+            "id": "days-left",
+            "title": "4. Let the days left change the order",
+            "paragraphs": [],
+            "bullets": [
+              "14 days or more: run resale valuations and the municipal oversized garbage booking in parallel",
+              "7 to 13 days: check municipal availability first and keep a backup if resale does not work out",
+              "6 days or less: check municipal and retailer take-back options immediately; compare permitted collectors or estimate services only if those routes cannot meet the date"
+            ],
+            "links": []
+          },
+          {
+            "id": "paid-service",
+            "title": "5. Comparing paid services",
+            "paragraphs": [
+              "Household waste collection involves a municipal general waste treatment business permit or a municipal commission. An industrial waste permit or a secondhand dealer permit alone does not authorize household waste collection. When comparing estimates, check the following points.",
+              "When the deadline, volume or carrying items out is the problem, one option is to compare free estimates from several companies before deciding. Applications may not be accepted outside the service area, so first check whether your area is covered."
+            ],
+            "bullets": [
+              "Whether the company holds a general waste treatment business permit or a municipal commission",
+              "What the estimate covers (carrying out, loading, disposal fees)",
+              "Conditions under which additional fees apply",
+              "Cancellation fees and the cancellation deadline",
+              "How the work date and time are confirmed, and whether it meets your move-out date"
+            ],
+            "links": []
+          },
+          {
+            "id": "storage",
+            "title": "6. Storage as an option",
+            "paragraphs": [
+              "For items you are unsure about discarding, or that you will use on a set date, compare storage instead of forcing a disposal decision. Compare the total cost, including initial fees, management fees, transport, minimum term and cancellation, not only the monthly fee."
+            ],
+            "bullets": [],
+            "links": []
+          },
+          {
+            "id": "summary",
+            "title": "Summary",
+            "paragraphs": [
+              "The order is: can the municipality make it in time, can selling or giving away reduce the volume, and only then compare paid services when the deadline or carrying items out is still a problem. Work backwards from your move-out date and start with the checks you can do today.",
+              "The full sorting process is in our guide to unwanted items before a move."
+            ],
+            "bullets": [],
+            "links": [
+              {
+                "label": "Guide to unwanted items before a move",
+                "href": "/en/guides/dispose-furniture-japan/"
+              }
+            ]
+          }
+        ]
+      }
     }
   },
   "products": {
@@ -637,6 +843,7 @@
     "objects": [
       "true-towel-classic-sugoi-face-towel",
       "hiorie-hotel-big-face-towel"
-    ]
+    ],
+    "oversized": []
   }
 }

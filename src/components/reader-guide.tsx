@@ -6,9 +6,19 @@ import { getApprovedProduct } from '@/lib/products';
 import { readerSchema } from '@/lib/reader-seo';
 import { furnitureGuide } from '@/data/furniture-guide';
 import { ServiceOptions } from './service-options';
+// Official A8 text creatives for the oversized-garbage guide, issued after partnership approval on 2026-12-21. Keep the anchor and 1x1 tracking pixel exactly as issued.
+const oversizedServiceHtml={
+ poimitsu:'<a href="https://px.a8.net/svt/ejp?a8mat=4BIW0A+FP0DV6+5Y1K+5YZ76" rel="nofollow">不用品回収無料一括見積もりの「ぽいみつ」</a><img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4BIW0A+FP0DV6+5Y1K+5YZ76" alt="">',
+ dottoAr:'<a href="https://px.a8.net/svt/ejp?a8mat=4BIW0A+GHL6WI+3YJ4+5YJRM" rel="nofollow">トランクルームならドッとあ〜るコンテナ</a><img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BIW0A+GHL6WI+3YJ4+5YJRM" alt="">'
+};
+function OversizedServiceLink({locale,service,category,html}:{locale:Locale;service:string;category:string;html:string}) {
+ const en=locale==='en';
+ return <div className="reader-services"><p className="small">{en?'PR · Advertising: the following is an external advertising link. We may earn a commission. Confirm the service area and conditions before applying.':'PR・広告：以下は外部サイトへの広告リンクです。当サイトに報酬が発生する場合があります。申込前に対応エリアと条件を確認してください。'}</p>
+ <div data-measure-service={service} data-measure-category={category} data-measure-provider="a8" data-measure-link="guide_service" className="service-purchase"><span dangerouslySetInnerHTML={{__html:html}}/></div></div>;
+}
 export function ReaderGuide({guideKey,locale}:{guideKey:GuideKey;locale:Locale}) {
  const en=locale==='en',c=readerGuides[guideKey][locale],path=(p:string)=>localizedPath(locale,p);
- const ids=guideKey==='moving'?[]:guideProducts[guideKey];
+ const ids=guideProducts[guideKey]??[];
  return <article className="reader-guide page-shell"><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(readerSchema(guideKey,locale)).replace(/</g,'\u003c')}}/>
  <nav className="breadcrumbs" aria-label={en?'Breadcrumb':'パンくず'}><Link href={path('/')}>{en?'Home':'TOP'}</Link><span>/</span><Link href={path('/guides/')}>{en?'Guides':'ガイド'}</Link><span>/</span><span aria-current="page">{c.title}</span></nav>
  <header><p className="eyebrow">Living with Enough · Practical guide</p><h1>{c.title}</h1><p>{c.lead}</p><p className="small">{en?'By Living with Enough · Information checked: ':'Living with Enough 編集 · 情報確認日：'}<time dateTime={editorialCheckedAt}>{editorialCheckedAt}</time></p><p className="reader-disclosure">{en?'Advertising: links to existing product pages or marked services may lead to affiliate advertising. We may earn a commission. No hands-on testing is claimed.':'広告について：既存商品ページやPR表示のサービスにはアフィリエイト広告が含まれ、当サイトに報酬が発生する場合があります。実使用レビューではありません。'} <Link href={path('/affiliate-disclosure/')}>{en?'Disclosure and analytics settings':'広告・解析設定'}</Link></p></header>
@@ -17,12 +27,12 @@ export function ReaderGuide({guideKey,locale}:{guideKey:GuideKey;locale:Locale})
  <p>{en?'You do not need to decide everything at once. Start with the free or lower-cost route, and compare a paid service only when a deadline, volume or carrying items out makes the simple route difficult.':'全部を一度に決める必要はありません。まずは無料・安い方法から確認し、有料サービスは期限・量・搬出で困る場合の選択肢として比べます。'}</p>
  <nav className="reader-goals" aria-label={en?'Choose your situation':'状況から選ぶ'}>
  {([
-  ['sell',en?'Still useful and may have value':'まだ使える物を売りたい',en?'Check accepted categories first, then ask for a resale valuation.':'楽器・オーディオ・ブランド品など、対象品目を確認して買取へ。'],
-  ['dispose',en?'Municipal oversized garbage may work':'自治体の粗大ごみで間に合いそう',en?'Check the item, size, fee and booking date on your municipality website.':'品目・寸法・手数料・予約日を、住んでいる市区町村の公式案内で確認。'],
-  ['dispose',en?'Move-out is near, or there is too much to carry':'退去日が近い・量が多い・搬出できない',en?'If the municipal route will not work in time, compare estimates only after checking household-waste permission or commission.':'自治体で間に合わない場合だけ、一般廃棄物の許可・委託を確認したうえで見積りを比較。'],
-  ['store',en?'You will use it again and want to store it':'また使う物を預けたい',en?'Store only items with a planned use date, after comparing the total cost and return date.':'使う日を決められる物だけ、保管の総額と返却日を比べてから預ける。'],
-  ['help',en?'You want help with cleaning':'掃除を手伝ってほしい',en?'Cleaning is separate from waste collection. Confirm the scope and total price first.':'ごみ回収とは別です。作業範囲と総額を確認してから予約。']
- ] as const).map(([id,title,description])=><a key={title} href={'#'+id}><strong>{title}</strong><span>{description}</span></a>)}
+  ['#sell',en?'Still useful and may have value':'まだ使える物を売りたい',en?'Check accepted categories first, then ask for a resale valuation.':'楽器・オーディオ・ブランド品など、対象品目を確認して買取へ。'],
+  ['#dispose',en?'Municipal oversized garbage may work':'自治体の粗大ごみで間に合いそう',en?'Check the item, size, fee and booking date on your municipality website.':'品目・寸法・手数料・予約日を、住んでいる市区町村の公式案内で確認。'],
+  [guideRoutes.oversized[locale],en?'Move-out is near, or there is too much to carry':'退去日が近い・量が多い・搬出できない',en?'If the municipal booking will not make your move-out date, read the deadline guide before comparing estimates.':'自治体の粗大ごみ予約が退去日に間に合わないときの選択肢を、見積り比較の前に確認。'],
+  ['#store',en?'You will use it again and want to store it':'また使う物を預けたい',en?'Store only items with a planned use date, after comparing the total cost and return date.':'使う日を決められる物だけ、保管の総額と返却日を比べてから預ける。'],
+  ['#help',en?'You want help with cleaning':'掃除を手伝ってほしい',en?'Cleaning is separate from waste collection. Confirm the scope and total price first.':'ごみ回収とは別です。作業範囲と総額を確認してから予約。']
+ ] as const).map(([href,title,description])=><a key={title} href={href}><strong>{title}</strong><span>{description}</span></a>)}
  </nav>
  <div className="reader-route-days">
  <p><strong>{en?'Your move-out date changes the order.':'退去日までの日数でも、順番が変わります。'}</strong></p>
@@ -38,6 +48,8 @@ export function ReaderGuide({guideKey,locale}:{guideKey:GuideKey;locale:Locale})
  {guideKey==='moving'&&s.id==='sell'&&<ServiceOptions locale={locale} kind="sell"/>}
  {guideKey==='moving'&&s.id==='store'&&<ServiceOptions locale={locale} kind="store"/>}
  {guideKey==='moving'&&s.id==='help'&&<ServiceOptions locale={locale} kind="outsource"/>}
+ {guideKey==='oversized'&&s.id==='paid-service'&&<OversizedServiceLink locale={locale} service="poimitsu" category="dispose" html={oversizedServiceHtml.poimitsu}/>}
+ {guideKey==='oversized'&&s.id==='storage'&&<OversizedServiceLink locale={locale} service="dotto-ar" category="store" html={oversizedServiceHtml.dottoAr}/>}
  </section>)}
  {ids.length>0&&<section id="selected-products"><h2>{en?'Compare only what you still need':'必要な役割だけ、候補を比べる'}</h2><p>{en?'These are existing approved products, not a bundle to buy. Prices are dated records, not live quotes. Keep what already works.':'既存の承認済み商品から選んだ候補です。セット購入の推奨ではなく、価格も記録時点の情報です。使える手持ちを先に生かしてください。'}</p>{ids.map(id=>{const p=getApprovedProduct(id,locale);if(!p||p.isSample)return null;return <article key={id} className="reader-product" data-measure-product={p.id} data-measure-category={p.category} data-measure-provider={p.affiliateProvider||'none'}><h3>{p.name}</h3><p>{p.livingBenefit}</p><p className="small">{p.priceLabel||'¥'+p.price.toLocaleString('ja-JP')} · {en?'Checked: ':'価格確認日：'}{p.priceCheckedAt|| (en?'Not recorded':'未記録')}</p><p>{en?'Dimensions: ':'寸法：'}{p.dimensions}</p><ul>{p.caveats.map(n=><li key={n}>{n}</li>)}</ul><Link className="text-link" href={path('/products/'+id+'/')}>{en?'Read dimensions, delivery and purchase notes →':'寸法・配送・購入前の注意を確認する →'}</Link></article>;})}</section>}
  {guideKey==='starting'&&<section><h2>{en?'For the next furniture decision':'次に家具を選ぶときに'}</h2><p>{en?'For retailer comparisons and detailed delivery/return checks, use our furniture buying guide rather than starting another shopping list.':'販売店比較と配送・返品の詳しい確認は、英語の家具購入ガイドへ。買い物リストを増やす前に条件を確かめます。'}</p><Link className="text-link" href={furnitureGuide.path}>Where to Buy Quality Furniture in Japan →</Link></section>}
