@@ -32,12 +32,14 @@ test('承認済みユアマイスター案件はOUTSOURCEにだけ表示する',
   assert.deepEqual(visibleAuditServices('sell','other'),[]);
   assert.deepEqual(visibleAuditServices('store','other'),[]);
 });
-test('ブランディアだけをブランド品SELLの主導線にする',()=>{
-  assert.deepEqual(visibleAuditServices('sell','clothes-bags').map(service=>service.programId),['s00000007299001']);
+test('ブランドオフだけをブランド品SELLの主導線にする',()=>{
+  assert.deepEqual(visibleAuditServices('sell','clothes-bags').map(service=>service.programId),['s00000024224001']);
   assert.deepEqual(visibleAuditServices('store','clothes-bags').map(service=>service.id),['moclean-storage']);
+  const brandear = auditServices.find(service=>service.id==='brandear');
+  assert.equal(brandear?.isPublished,false);
   const brandOff = auditServices.find(service=>service.id==='brand-off');
   assert.equal(brandOff?.status,'approved');
-  assert.equal(brandOff?.isPublished,false);
+  assert.equal(brandOff?.isPublished,true);
 });
 
 test('リネット保管は非公開で、将来の候補も衣類カテゴリのSTOREに限定する',()=>{
