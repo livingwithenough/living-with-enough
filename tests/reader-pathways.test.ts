@@ -37,13 +37,15 @@ test('reader product links use existing approved records and product detail has 
  const {ReaderGuide}=load('src/components/reader-guide.tsx');const {ProductDetailContent}=load('src/components/product-detail-content.tsx');const {getApprovedProducts}=load('src/lib/products.ts');
  for(const locale of ['ja','en']){const start=renderToStaticMarkup(createElement(ReaderGuide,{guideKey:'starting',locale}));assert.ok(start.includes('where-to-buy-quality-furniture-in-japan'));assert.ok(!start.includes('0.gif'));assert.equal(count(start,'class="reader-product"'),5);const objects=renderToStaticMarkup(createElement(ReaderGuide,{guideKey:'objects',locale}));assert.ok(objects.includes('takada1948'));assert.ok(objects.includes('oigen.jp'));assert.ok(!objects.includes('affiliate.rakuten'));const products=getApprovedProducts(locale);assert.equal(products.length,24);for(const p of products){const html=renderToStaticMarkup(createElement(ProductDetailContent,{product:p}));if(p.a8TextHtml)assert.equal(count(html,p.a8TextHtml),1,p.id);if(p.a8BannerHtml)assert.equal(count(html,p.a8BannerHtml),1,p.id);assert.ok(html.indexOf('detail-purchase')<html.indexOf(locale==='en'?'Role in your home':'暮らしでの役割'));}}
 });
-test('oversized garbage deadline guide shows only the two approved A8 creatives with PR labels and internal links',()=>{
+test('oversized garbage deadline guide shows only the three approved A8 creatives with PR labels and internal links',()=>{
  const {ReaderGuide}=load('src/components/reader-guide.tsx');
  const poimitsu='<a href="https://px.a8.net/svt/ejp?a8mat=4BIW0A+FP0DV6+5Y1K+5YZ76" rel="nofollow">不用品回収無料一括見積もりの「ぽいみつ」</a><img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4BIW0A+FP0DV6+5Y1K+5YZ76" alt="">';
  const dottoAr='<a href="https://px.a8.net/svt/ejp?a8mat=4BIW0A+GHL6WI+3YJ4+5YJRM" rel="nofollow">トランクルームならドッとあ〜るコンテナ</a><img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BIW0A+GHL6WI+3YJ4+5YJRM" alt="">';
+ const spacePlus='<A href="https://px.a8.net/svt/ejp?a8mat=4BIYD0+C2MGDU+3GJ2+5YJRM" rel="nofollow">『トランクルーム』『コンテナトランク』レンタル収納スペースの<B>スペースプラス</B></A><img border="0" width="1" height="1" src="https://www13.a8.net/0.gif?a8mat=4BIYD0+C2MGDU+3GJ2+5YJRM" alt="">';
  for(const locale of ['ja','en'] as const){
   const html=renderToStaticMarkup(createElement(ReaderGuide,{guideKey:'oversized',locale}));
-  assert.equal(count(html,poimitsu),1);assert.equal(count(html,dottoAr),1);
+  assert.equal(count(html,poimitsu),1);assert.equal(count(html,dottoAr),1);assert.equal(count(html,spacePlus),1);
+  assert.ok(html.includes(locale==='en'?'around 280 storage locations':'全国に約280店舗'));
   assert.ok(html.includes(locale==='en'?'PR · Advertising':'PR・広告'));
   assert.ok(html.includes('href="'+guideRoutes.moving[locale]+'"'));
   for(const unpublished of ['ハローストレージ','minikura','おそうじニコッと','最安'])assert.ok(!html.includes(unpublished),unpublished);

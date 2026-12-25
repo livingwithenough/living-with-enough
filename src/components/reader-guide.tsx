@@ -6,14 +6,16 @@ import { getApprovedProduct } from '@/lib/products';
 import { readerSchema } from '@/lib/reader-seo';
 import { furnitureGuide } from '@/data/furniture-guide';
 import { ServiceOptions } from './service-options';
-// Official A8 text creatives for the oversized-garbage guide, issued after partnership approval on 2026-12-21. Keep the anchor and 1x1 tracking pixel exactly as issued.
+// Official A8 text creatives for the oversized-garbage guide, issued after partnership approval (poimitsu/dottoAr on 2026-12-21, spacePlus on 2026-12-25). Keep the anchor and 1x1 tracking pixel exactly as issued.
 const oversizedServiceHtml={
  poimitsu:'<a href="https://px.a8.net/svt/ejp?a8mat=4BIW0A+FP0DV6+5Y1K+5YZ76" rel="nofollow">不用品回収無料一括見積もりの「ぽいみつ」</a><img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4BIW0A+FP0DV6+5Y1K+5YZ76" alt="">',
- dottoAr:'<a href="https://px.a8.net/svt/ejp?a8mat=4BIW0A+GHL6WI+3YJ4+5YJRM" rel="nofollow">トランクルームならドッとあ〜るコンテナ</a><img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BIW0A+GHL6WI+3YJ4+5YJRM" alt="">'
+ dottoAr:'<a href="https://px.a8.net/svt/ejp?a8mat=4BIW0A+GHL6WI+3YJ4+5YJRM" rel="nofollow">トランクルームならドッとあ〜るコンテナ</a><img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BIW0A+GHL6WI+3YJ4+5YJRM" alt="">',
+ spacePlus:'<A href="https://px.a8.net/svt/ejp?a8mat=4BIYD0+C2MGDU+3GJ2+5YJRM" rel="nofollow">『トランクルーム』『コンテナトランク』レンタル収納スペースの<B>スペースプラス</B></A><img border="0" width="1" height="1" src="https://www13.a8.net/0.gif?a8mat=4BIYD0+C2MGDU+3GJ2+5YJRM" alt="">'
 };
-function OversizedServiceLink({locale,service,category,html}:{locale:Locale;service:string;category:string;html:string}) {
+function OversizedServiceLink({locale,service,category,html,note}:{locale:Locale;service:string;category:string;html:string;note?:string}) {
  const en=locale==='en';
  return <div className="reader-services"><p className="small">{en?'PR · Advertising: the following is an external advertising link. We may earn a commission. Confirm the service area and conditions before applying.':'PR・広告：以下は外部サイトへの広告リンクです。当サイトに報酬が発生する場合があります。申込前に対応エリアと条件を確認してください。'}</p>
+ {note&&<p>{note}</p>}
  <div data-measure-service={service} data-measure-category={category} data-measure-provider="a8" data-measure-link="guide_service" className="service-purchase"><span dangerouslySetInnerHTML={{__html:html}}/></div></div>;
 }
 export function ReaderGuide({guideKey,locale}:{guideKey:GuideKey;locale:Locale}) {
@@ -50,6 +52,7 @@ export function ReaderGuide({guideKey,locale}:{guideKey:GuideKey;locale:Locale})
  {guideKey==='moving'&&s.id==='help'&&<ServiceOptions locale={locale} kind="outsource"/>}
  {guideKey==='oversized'&&s.id==='paid-service'&&<OversizedServiceLink locale={locale} service="poimitsu" category="dispose" html={oversizedServiceHtml.poimitsu}/>}
  {guideKey==='oversized'&&s.id==='storage'&&<OversizedServiceLink locale={locale} service="dotto-ar" category="store" html={oversizedServiceHtml.dottoAr}/>}
+ {guideKey==='oversized'&&s.id==='storage'&&<OversizedServiceLink locale={locale} service="space-plus" category="store" html={oversizedServiceHtml.spacePlus} note={en?'Space Plus operates around 280 storage locations across Japan, but availability and prices vary by location. Check a nearby location, and whether its Japanese-language application process works for you, before applying.':'スペースプラスは全国に約280店舗ありますが、空き状況や料金は店舗ごとに異なります。申込前に、近くの店舗で利用できるか確認してください。'}/>}
  </section>)}
  {ids.length>0&&<section id="selected-products"><h2>{en?'Compare only what you still need':'必要な役割だけ、候補を比べる'}</h2><p>{en?'These are existing approved products, not a bundle to buy. Prices are dated records, not live quotes. Keep what already works.':'既存の承認済み商品から選んだ候補です。セット購入の推奨ではなく、価格も記録時点の情報です。使える手持ちを先に生かしてください。'}</p>{ids.map(id=>{const p=getApprovedProduct(id,locale);if(!p||p.isSample)return null;return <article key={id} className="reader-product" data-measure-product={p.id} data-measure-category={p.category} data-measure-provider={p.affiliateProvider||'none'}><h3>{p.name}</h3><p>{p.livingBenefit}</p><p className="small">{p.priceLabel||'¥'+p.price.toLocaleString('ja-JP')} · {en?'Checked: ':'価格確認日：'}{p.priceCheckedAt|| (en?'Not recorded':'未記録')}</p><p>{en?'Dimensions: ':'寸法：'}{p.dimensions}</p><ul>{p.caveats.map(n=><li key={n}>{n}</li>)}</ul><Link className="text-link" href={path('/products/'+id+'/')}>{en?'Read dimensions, delivery and purchase notes →':'寸法・配送・購入前の注意を確認する →'}</Link></article>;})}</section>}
  {guideKey==='starting'&&<section><h2>{en?'For the next furniture decision':'次に家具を選ぶときに'}</h2><p>{en?'For retailer comparisons and detailed delivery/return checks, use our furniture buying guide rather than starting another shopping list.':'販売店比較と配送・返品の詳しい確認は、英語の家具購入ガイドへ。買い物リストを増やす前に条件を確かめます。'}</p><Link className="text-link" href={furnitureGuide.path}>Where to Buy Quality Furniture in Japan →</Link></section>}
