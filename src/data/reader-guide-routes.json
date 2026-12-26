@@ -38,5 +38,17 @@
   "housekeeper": {
     "ja": "/guides/how-to-hire-housekeeper-japan/",
     "en": "/en/guides/how-to-hire-housekeeper-japan/"
+  },
+  "sofa": {
+    "ja": "/guides/dispose-sofa-mattress-japan/",
+    "en": "/en/guides/dispose-sofa-mattress-japan/"
+  },
+  "appliances": {
+    "ja": "/guides/dispose-home-appliances-japan/",
+    "en": "/en/guides/dispose-home-appliances-japan/"
+  },
+  "inspection": {
+    "ja": "/guides/moving-out-inspection-cleaning-japan/",
+    "en": "/en/guides/moving-out-inspection-cleaning-japan/"
   }
 }

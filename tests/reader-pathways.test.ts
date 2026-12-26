@@ -100,3 +100,27 @@ test('English search guides for storage, selling furniture and hiring a housekee
   for(const html of [storage,selling,housekeeper])for(const unpublished of ['ハローストレージ','minikura','おそうじニコッと','最安'])assert.ok(!html.includes(unpublished),unpublished);
  }
 });
+
+test('English search guides for sofa disposal, home appliances and moving-out inspection are published with approved links only',()=>{
+ const {ReaderGuide}=load('src/components/reader-guide.tsx');
+ assert.equal(guideRoutes.sofa.en,'/en/guides/dispose-sofa-mattress-japan/');
+ assert.equal(guideRoutes.appliances.en,'/en/guides/dispose-home-appliances-japan/');
+ assert.equal(guideRoutes.inspection.en,'/en/guides/moving-out-inspection-cleaning-japan/');
+ assert.match(readerGuides.sofa.en.title,/Dispose of a Sofa or Mattress in Japan/);
+ assert.match(readerGuides.appliances.en.title,/Dispose of Home Appliances in Japan/);
+ assert.match(readerGuides.inspection.en.title,/Moving Out of a Japanese Apartment/);
+ for(const locale of ['ja','en'] as const){
+  const sofa=renderToStaticMarkup(createElement(ReaderGuide,{guideKey:'sofa',locale}));
+  assert.ok(sofa.includes('PR'));assert.ok(sofa.includes('4BIW0A+FP0DV6'));
+  assert.ok(sofa.includes(guideRoutes.leaving[locale]));assert.ok(sofa.includes(guideRoutes.selling[locale]));
+  if(locale==='en')assert.ok(sofa.includes('Japanese-language application process')||sofa.includes('may be in Japanese'));
+  const appliances=renderToStaticMarkup(createElement(ReaderGuide,{guideKey:'appliances',locale}));
+  assert.ok(!appliances.includes('px.a8.net'));assert.ok(!appliances.includes('0.gif'));
+  assert.ok(appliances.includes(guideRoutes.leaving[locale]));
+  const inspection=renderToStaticMarkup(createElement(ReaderGuide,{guideKey:'inspection',locale}));
+  assert.ok(inspection.includes('PR'));assert.ok(inspection.includes('4BIW0A+FP0DV6'));assert.ok(inspection.includes('4BIYD0+C2MGDU'));
+  assert.ok(inspection.includes(guideRoutes.storage[locale]));
+  if(locale==='en')assert.ok(inspection.includes('Japanese-language application process'));
+  for(const html of [sofa,appliances,inspection])for(const unpublished of ['ハローストレージ','minikura','おそうじニコッと','最安','必ず'])assert.ok(!html.includes(unpublished),unpublished);
+ }
+});

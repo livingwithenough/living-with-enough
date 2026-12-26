@@ -40,6 +40,18 @@
     "housekeeper": {
       "ja": "/guides/how-to-hire-housekeeper-japan/",
       "en": "/en/guides/how-to-hire-housekeeper-japan/"
+    },
+    "sofa": {
+      "ja": "/guides/dispose-sofa-mattress-japan/",
+      "en": "/en/guides/dispose-sofa-mattress-japan/"
+    },
+    "appliances": {
+      "ja": "/guides/dispose-home-appliances-japan/",
+      "en": "/en/guides/dispose-home-appliances-japan/"
+    },
+    "inspection": {
+      "ja": "/guides/moving-out-inspection-cleaning-japan/",
+      "en": "/en/guides/moving-out-inspection-cleaning-japan/"
     }
   },
   "content": {
@@ -2150,6 +2162,634 @@
           }
         ]
       }
+    },
+    "sofa": {
+      "en": {
+        "title": "How to Dispose of a Sofa or Mattress in Japan",
+        "description": "How to dispose of a sofa or mattress in Japan: sell or give it away first, book municipal oversized garbage, and compare permitted collectors only when the deadline or carrying it out is the problem.",
+        "lead": "A sofa or mattress is awkward to move and easy to leave too late. Start with the free routes — selling or giving it away — then municipal oversized garbage, and compare paid collectors only if the date or the carrying-out route makes those routes difficult.",
+        "sections": [
+          {
+            "id": "sell-give",
+            "title": "1. First, try selling or giving it away",
+            "paragraphs": [
+              "A clean sofa in good condition may sell or find a new home through a secondhand shop, a flea-market app, or a local giveaway listing. Mattresses are harder: many buyers and shops refuse used mattresses for hygiene reasons, so do not count on a sale.",
+              "Photograph the item honestly, measure its width, depth and height, and say clearly whether the buyer must collect it. The carrying-out route — door width, stairs, elevator size — decides whether a free handover is realistic at all."
+            ],
+            "bullets": [
+              "Honest photos, stains and damage included",
+              "Exact dimensions and whether legs or covers come off",
+              "Who carries it out, and by what date"
+            ],
+            "links": []
+          },
+          {
+            "id": "municipal",
+            "title": "2. Municipal oversized garbage is the standard route",
+            "paragraphs": [
+              "In most municipalities, a sofa is oversized garbage (sodai gomi). You book a collection date with your city or ward, buy the required oversized-garbage stickers for the fee, attach them, and carry the item to the designated collection point yourself on the morning of collection.",
+              "Fees depend on the item and its size, and booking lead times vary by municipality and season. Check your municipality's official guide for the item category, fee, sticker purchase points and how far ahead you need to book — especially before a move-out date."
+            ],
+            "bullets": [
+              "Book early: collection dates can fill up",
+              "Fee and stickers depend on item and size",
+              "You carry it to the collection point yourself"
+            ],
+            "links": []
+          },
+          {
+            "id": "mattress",
+            "title": "3. Mattresses need an extra check",
+            "paragraphs": [
+              "Mattress rules differ more than sofa rules. Some municipalities accept spring mattresses as oversized garbage, some charge differently by size, and some do not accept them at all or ask for dismantling. A futon or a thin folding mattress may fall under a different category.",
+              "Search your municipality's item list for the exact type you have — spring mattress, urethane mattress, bed frame and mattress together — before assuming the sofa route applies. If the municipality cannot take it, ask what route they recommend instead."
+            ],
+            "bullets": [
+              "Check spring mattresses separately from futons",
+              "Bed frame and mattress may be separate items",
+              "If refused, ask the municipality for the correct route"
+            ],
+            "links": []
+          },
+          {
+            "id": "carrying",
+            "title": "4. Measure the carrying-out route before you commit",
+            "paragraphs": [
+              "Most failed handovers and collections are really measurement problems. Measure the narrowest door, hallway turns, stairwell landings and the elevator interior, and compare them with the sofa's dimensions in every orientation.",
+              "If the item cannot come out in one piece, check whether legs, arms or covers detach, and whether dismantling changes the municipal fee category. Tell any buyer or collector about tight turns before the day, not on the day."
+            ],
+            "bullets": [
+              "Narrowest door and hallway turns",
+              "Elevator interior and weight limit",
+              "Detachable legs, arms and covers"
+            ],
+            "links": []
+          },
+          {
+            "id": "paid-service",
+            "title": "5. Compare permitted collectors only when timing or carrying is the problem",
+            "paragraphs": [
+              "If the municipal booking cannot meet your move-out date, or you cannot carry the item out, a paid collector may be the practical option. Household waste collection in Japan requires a municipal general-waste collection permit or a municipal commission; an industrial-waste or secondhand-dealer licence alone does not cover it.",
+              "Compare written estimates that state the total, what carrying-out includes, and what could add fees. We have not verified English support for the service linked below, and the application process may be in Japanese, so confirm the language, service area and conditions before applying. The link below is an advertising link."
+            ],
+            "bullets": [
+              "Ask for the permit or municipal commission",
+              "Total price and possible extra fees in writing",
+              "Confirm English support before relying on it"
+            ],
+            "links": [
+              {
+                "label": "Leaving Japan: How to Dispose of Furniture Before You Move Out",
+                "href": "/en/guides/leaving-japan-furniture-disposal/"
+              },
+              {
+                "label": "When the Oversized Garbage Booking Will Not Make Your Move-Out Date",
+                "href": "/en/guides/oversized-garbage-move-out-deadline/"
+              }
+            ]
+          },
+          {
+            "id": "checklist",
+            "title": "6. Final check before collection day",
+            "paragraphs": [
+              "Empty cushions and storage compartments, remove personal items, and clean the item enough that the next person — or the collection crew — is not surprised. Attach stickers where they are visible and will not fall off.",
+              "Put the item out only at the time and place your municipality or collector specifies. Leaving furniture outside early can be treated as illegal dumping and can cause trouble with neighbours and your landlord."
+            ],
+            "bullets": [
+              "Personal items removed from cushions and storage",
+              "Stickers attached visibly",
+              "Out only at the specified time and place"
+            ],
+            "links": [
+              {
+                "label": "Selling Used Furniture in Japan: Where It Works and What to Check",
+                "href": "/en/guides/selling-used-furniture-in-japan/"
+              }
+            ]
+          }
+        ]
+      },
+      "ja": {
+        "title": "ソファ・マットレスの処分方法：売る・譲る・粗大ごみの順番",
+        "description": "ソファやマットレスを処分するときの順番。まず売る・譲る、次に自治体の粗大ごみ、期限や搬出で困る場合だけ許可業者を比べるためのガイドです。",
+        "lead": "ソファやマットレスは運ぶのが大変で、後回しにしがちです。まずは売る・譲るという無料の方法、次に自治体の粗大ごみ、それでも期限や搬出経路で難しい場合だけ有料の回収を比べましょう。",
+        "sections": [
+          {
+            "id": "sell-give",
+            "title": "1. まず、売る・譲るを試す",
+            "paragraphs": [
+              "状態のよいソファは、リサイクルショップやフリマアプリ、譲渡の掲示で次の使い手が見つかる場合があります。マットレスは衛生面から買い手や店舗に断られることが多く、売却を前提にしないほうが安全です。",
+              "傷や汚れを含めて正直に写真を撮り、幅・奥行き・高さを測って、引き取りに来てもらう条件かどうかを明確にしましょう。ドアの幅、階段、エレベーターの大きさといった搬出経路で、無料の受け渡しができるかどうかが決まります。"
+            ],
+            "bullets": [
+              "傷や汚れも含めた写真",
+              "正確な寸法と、脚やカバーが外れるか",
+              "誰が搬出するか、いつまでか"
+            ],
+            "links": []
+          },
+          {
+            "id": "municipal",
+            "title": "2. 基本は自治体の粗大ごみ",
+            "paragraphs": [
+              "多くの自治体で、ソファは粗大ごみです。市区町村に収集日を予約し、手数料分の粗大ごみ処理券を買って貼り、収集日の朝に指定の場所まで自分で運び出します。",
+              "手数料は品目や大きさで変わり、予約の取りやすさも自治体や時期で異なります。品目の区分、手数料、処理券の購入場所、どれくらい前に予約が必要かは、住んでいる市区町村の公式案内で確認してください。退去日が決まっている場合は特に早めに。"
+            ],
+            "bullets": [
+              "予約は早めに：収集日が埋まることがある",
+              "手数料と処理券は品目・大きさ次第",
+              "集積場所までは自分で運ぶ"
+            ],
+            "links": []
+          },
+          {
+            "id": "mattress",
+            "title": "3. マットレスは追加の確認を",
+            "paragraphs": [
+              "マットレスの扱いはソファより自治体差が大きいです。スプリングマットレスを粗大ごみで受け付ける自治体もあれば、大きさで料金が変わる自治体、受け付けない自治体、解体を求める自治体もあります。布団や薄い折りたたみマットレスは別の区分になる場合があります。",
+              "スプリングマットレス、ウレタンマットレス、ベッドフレームとマットレスのセットなど、自分の品目で自治体の品目一覧を確認してから判断しましょう。受け付けない場合は、正しい出し方を自治体に聞いてください。"
+            ],
+            "bullets": [
+              "スプリングマットレスは布団と分けて確認",
+              "フレームとマットレスは別品目の場合がある",
+              "断られたら自治体に正しい方法を聞く"
+            ],
+            "links": []
+          },
+          {
+            "id": "carrying",
+            "title": "4. 約束する前に搬出経路を測る",
+            "paragraphs": [
+              "受け渡しや回収がうまくいかない原因の多くは寸法です。一番狭いドア、廊下の曲がり角、階段の踊り場、エレベーターの内寸を測り、ソファをどの向きで通すかと比べてください。",
+              "そのまま出せない場合は、脚や肘掛け、カバーが外れるか、解体で自治体の料金区分が変わるかを確認しましょう。狭い場所があることは、当日ではなく事前に買い手や業者へ伝えてください。"
+            ],
+            "bullets": [
+              "一番狭いドアと廊下の曲がり角",
+              "エレベーターの内寸と積載量",
+              "外せる脚・肘掛け・カバー"
+            ],
+            "links": []
+          },
+          {
+            "id": "paid-service",
+            "title": "5. 期限や搬出で困る場合だけ、許可業者を比べる",
+            "paragraphs": [
+              "自治体の予約が退去日に間に合わない場合や、自分で運び出せない場合は、有料の回収が現実的な選択肢になります。家庭のごみの回収には、市区町村の一般廃棄物収集運搬業の許可、または市区町村からの委託が必要です。産業廃棄物の許可や古物商の許可だけでは足りません。",
+              "総額、搬出に含まれる作業、追加料金が発生する条件を書面で比べてください。下のリンクは広告リンクです。英語対応は未確認で、申込手続きが日本語になる場合があるため、言語・対応エリア・条件を事前に確認してください。"
+            ],
+            "bullets": [
+              "許可または市区町村の委託を確認",
+              "総額と追加料金の条件を書面で",
+              "英語対応は頼る前に確認"
+            ],
+            "links": [
+              {
+                "label": "日本を離れるときの家具処分：退去日から逆算する進め方",
+                "href": "/guides/leaving-japan-furniture-disposal/"
+              },
+              {
+                "label": "粗大ごみの予約が退去日に間に合わないときの選択肢",
+                "href": "/guides/oversized-garbage-move-out-deadline/"
+              }
+            ]
+          },
+          {
+            "id": "checklist",
+            "title": "6. 収集日前の最終確認",
+            "paragraphs": [
+              "クッションや収納部分を空にして私物を取り出し、次の人や回収の方が驚かない程度にきれいにしましょう。処理券は見える場所に、はがれないように貼ってください。",
+              "出すのは自治体や業者が指定した日時と場所だけにしましょう。早く出しすぎると不法投棄とみなされたり、近隣や大家さんとのトラブルになったりする場合があります。"
+            ],
+            "bullets": [
+              "クッションや収納から私物を取り出す",
+              "処理券を見える場所に貼る",
+              "指定の日時と場所にだけ出す"
+            ],
+            "links": [
+              {
+                "label": "中古家具を売る：譲る・買取・処分の順番と確認点",
+                "href": "/guides/selling-used-furniture-in-japan/"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "appliances": {
+      "en": {
+        "title": "How to Dispose of Home Appliances in Japan",
+        "description": "Air conditioners, TVs, fridges and washing machines cannot go out as oversized garbage in Japan. How retailer take-back, recycling fees and designated collection points work.",
+        "lead": "Four categories of home appliance follow a different law from furniture in Japan. Putting them out as oversized garbage is not an option, so plan the route — retailer take-back or a designated collection point — before your move-out date.",
+        "sections": [
+          {
+            "id": "four-items",
+            "title": "1. Four categories cannot go out as oversized garbage",
+            "paragraphs": [
+              "Air conditioners, televisions, refrigerators and freezers, and washing machines and clothes dryers are covered by Japan's Home Appliance Recycling Law. Municipalities do not collect them as oversized garbage, and they must be recycled through the system the law sets up.",
+              "This applies even if the appliance still works. If it works and someone will use it, selling or giving it away is still the first route to try; the recycling route is for appliances that are finished."
+            ],
+            "bullets": [
+              "Air conditioners",
+              "TVs",
+              "Refrigerators and freezers",
+              "Washing machines and clothes dryers"
+            ],
+            "links": []
+          },
+          {
+            "id": "replacement",
+            "title": "2. Buying a replacement: the retailer takes the old one",
+            "paragraphs": [
+              "When you buy a replacement appliance, the retailer is obliged to take back the old one of the same category. This is usually the simplest route: you pay the recycling fee and the retailer's transport fee, and the old appliance leaves when the new one arrives.",
+              "Ask for both amounts in writing before you buy, and check whether removal work — for an air conditioner, the uninstallation — is included or charged separately."
+            ],
+            "bullets": [
+              "Same-category replacement triggers take-back",
+              "Recycling fee plus transport fee",
+              "Check air-conditioner uninstallation charges"
+            ],
+            "links": []
+          },
+          {
+            "id": "disposal-only",
+            "title": "3. Disposal only: purchase store or designated collection point",
+            "paragraphs": [
+              "If you are not buying a replacement, first ask the store where you bought the appliance; retailers also have take-back duties for appliances they sold. If that store is unknown or far away, you can take the appliance to a designated collection point yourself after paying the recycling fee.",
+              "The recycling fee is paid with a home appliance recycling ticket, available through the Home Appliance Recycling Ticket Center and at post offices. Keep the ticket copy: it is your proof that the appliance entered the recycling system."
+            ],
+            "bullets": [
+              "Ask the store where you bought it first",
+              "Or deliver it to a designated collection point",
+              "Pay with a recycling ticket and keep your copy"
+            ],
+            "links": []
+          },
+          {
+            "id": "fees",
+            "title": "4. Recycling fees vary by manufacturer and size",
+            "paragraphs": [
+              "The recycling fee is set by manufacturer and, for TVs and refrigerators, by size, so there is no single price to quote here. Transport fees are set by the retailer or collector and vary as well.",
+              "Check the current fee for your manufacturer and model size through the Home Appliance Recycling Ticket Center, and confirm the transport fee with the retailer before committing. For air conditioners, also confirm who removes the indoor and outdoor units and what that costs."
+            ],
+            "bullets": [
+              "Fee depends on manufacturer and size",
+              "Transport fee is separate and varies",
+              "Confirm the total before you commit"
+            ],
+            "links": []
+          },
+          {
+            "id": "other-appliances",
+            "title": "5. Other appliances and computers follow other rules",
+            "paragraphs": [
+              "Smaller appliances — microwaves, rice cookers, vacuum cleaners and similar — are usually municipal oversized garbage or small-appliance recycling, depending on your municipality. Check the item list rather than assuming.",
+              "Computers and displays have their own manufacturer recycling system. If the PC carries a recycling mark, the manufacturer collects it without a recycling fee; otherwise a fee applies through the manufacturer. Erase personal data before any handover."
+            ],
+            "bullets": [
+              "Small appliances: check your municipality's list",
+              "PCs: manufacturer recycling system",
+              "Erase personal data before handover"
+            ],
+            "links": []
+          },
+          {
+            "id": "unlicensed",
+            "title": "6. Be careful with free collection trucks",
+            "paragraphs": [
+              "Trucks and flyers offering free collection of appliances are a common trap. Collecting household appliances without the proper permit can lead to illegal dumping, and some operators charge large fees after loading. A secondhand-dealer licence alone does not authorise household waste collection.",
+              "Use the retailer, the designated collection point, or a collector your municipality lists or permits, and keep the recycling ticket copy as proof. If an offer sounds free and effortless for a fridge or air conditioner, that is a reason to slow down, not to hurry."
+            ],
+            "bullets": [
+              "Free collection offers need extra scrutiny",
+              "Check permit or municipal listing",
+              "Keep the recycling ticket copy as proof"
+            ],
+            "links": [
+              {
+                "label": "Leaving Japan: How to Dispose of Furniture Before You Move Out",
+                "href": "/en/guides/leaving-japan-furniture-disposal/"
+              },
+              {
+                "label": "Disposing of Furniture and Unwanted Items in Japan",
+                "href": "/en/guides/dispose-furniture-japan/"
+              }
+            ]
+          }
+        ]
+      },
+      "ja": {
+        "title": "家電4品目の処分方法：粗大ごみに出せない理由と出し方",
+        "description": "エアコン・テレビ・冷蔵庫・洗濯機は粗大ごみに出せません。買い替え時の引き取り、リサイクル料金、指定引取場所の仕組みをまとめたガイドです。",
+        "lead": "家電4品目は、家具とは別の法律で扱われます。粗大ごみとして出すことはできないため、販売店の引き取りか指定引取場所か、退去日までに方法を決めておきましょう。",
+        "sections": [
+          {
+            "id": "four-items",
+            "title": "1. 4品目は粗大ごみに出せない",
+            "paragraphs": [
+              "エアコン、テレビ、冷蔵庫・冷凍庫、洗濯機・衣類乾燥機は家電リサイクル法の対象です。自治体は粗大ごみとして収集せず、法律の仕組みの中でリサイクルする必要があります。",
+              "まだ使える場合でも同じです。使える家電なら、まず売る・譲るを試すのが先で、リサイクルの方法は使い終わった家電のためのものです。"
+            ],
+            "bullets": [
+              "エアコン",
+              "テレビ",
+              "冷蔵庫・冷凍庫",
+              "洗濯機・衣類乾燥機"
+            ],
+            "links": []
+          },
+          {
+            "id": "replacement",
+            "title": "2. 買い替え時は販売店が引き取る",
+            "paragraphs": [
+              "同じ種類の家電に買い替える場合、販売店には古い家電を引き取る義務があります。リサイクル料金と販売店の運搬料金を払い、新しい家電の配送時に古い家電を持っていってもらうのが、たいてい一番簡単な方法です。",
+              "購入前に両方の金額を書面で確認し、エアコンの取り外し工事が含まれているか、別料金かも聞いておきましょう。"
+            ],
+            "bullets": [
+              "同じ種類への買い替えで引き取り対象",
+              "リサイクル料金＋運搬料金",
+              "エアコンの取り外し費用を確認"
+            ],
+            "links": []
+          },
+          {
+            "id": "disposal-only",
+            "title": "3. 処分のみなら購入店か指定引取場所へ",
+            "paragraphs": [
+              "買い替えをしない場合は、まず購入した販売店に相談してください。販売店には、販売した家電の引き取り義務もあります。購入店が分からない場合や遠い場合は、リサイクル料金を払って、指定引取場所へ自分で持ち込む方法があります。",
+              "リサイクル料金は家電リサイクル券で払います。家電リサイクル券センターや郵便局で手続きできます。券の控えは、家電がリサイクルの仕組みに入った証明になるので保管してください。"
+            ],
+            "bullets": [
+              "まず購入した販売店に相談",
+              "または指定引取場所へ持ち込む",
+              "リサイクル券の控えを保管"
+            ],
+            "links": []
+          },
+          {
+            "id": "fees",
+            "title": "4. リサイクル料金はメーカーと大きさで変わる",
+            "paragraphs": [
+              "リサイクル料金はメーカーごとに、テレビと冷蔵庫は大きさによっても決まっているため、ここで一つの金額を示すことはできません。運搬料金は販売店や回収業者ごとに異なります。",
+              "自分の家電のメーカーと大きさで、現在の料金を家電リサイクル券センターで確認し、運搬料金は販売店に確認してから決めましょう。エアコンは室内機・室外機の取り外しを誰が行い、いくらかかるかも確認してください。"
+            ],
+            "bullets": [
+              "料金はメーカーと大きさ次第",
+              "運搬料金は別で、業者ごとに異なる",
+              "決める前に総額を確認"
+            ],
+            "links": []
+          },
+          {
+            "id": "other-appliances",
+            "title": "5. その他の家電とパソコンは別の扱い",
+            "paragraphs": [
+              "電子レンジ、炊飯器、掃除機などの小型家電は、自治体によって粗大ごみか小型家電リサイクルの対象になります。思い込みで出さず、品目一覧を確認してください。",
+              "パソコンとディスプレイにはメーカーのリサイクル制度があります。リサイクルマークが付いていればメーカーが料金なしで回収し、付いていない場合はメーカー経由で料金がかかります。受け渡しの前に個人データは消去しましょう。"
+            ],
+            "bullets": [
+              "小型家電は自治体の品目一覧を確認",
+              "パソコンはメーカーのリサイクル制度",
+              "受け渡し前に個人データを消去"
+            ],
+            "links": []
+          },
+          {
+            "id": "unlicensed",
+            "title": "6. 無料回収のトラックに注意",
+            "paragraphs": [
+              "家電を無料で回収するというトラックやチラシは、よくある落とし穴です。許可のない回収は不法投棄につながる場合があり、積み込んだ後で高額を請求する業者もいます。古物商の許可だけでは、家庭のごみの回収はできません。",
+              "販売店、指定引取場所、または自治体が案内・許可している業者を使い、リサイクル券の控えを証明として保管してください。冷蔵庫やエアコンが無料で楽に片付く話ほど、急がず確認する理由があります。"
+            ],
+            "bullets": [
+              "無料回収の話は特に慎重に",
+              "許可または自治体の案内を確認",
+              "リサイクル券の控えを証明に保管"
+            ],
+            "links": [
+              {
+                "label": "日本を離れるときの家具処分：退去日から逆算する進め方",
+                "href": "/guides/leaving-japan-furniture-disposal/"
+              },
+              {
+                "label": "引っ越し前の不用品整理：売る・処分する・預けるの選び方",
+                "href": "/guides/moving-and-unwanted-items/"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "inspection": {
+      "en": {
+        "title": "Moving Out of a Japanese Apartment: Inspection and Cleaning",
+        "description": "Moving out of a Japanese apartment: notice periods, the final inspection, normal wear versus tenant charges, cleaning, and finishing furniture disposal before the inspection day.",
+        "lead": "The final inspection decides how much of your deposit comes back. Give notice on time, clean and photograph the rooms, and finish furniture disposal and storage before the inspection day, not after it.",
+        "sections": [
+          {
+            "id": "notice",
+            "title": "1. Give notice by the deadline in your contract",
+            "paragraphs": [
+              "Check your lease for how far in advance you must notify the landlord or agency, and how — many contracts require notice one or two months ahead, and the method matters as much as the date. Keep a record of when and how you gave notice.",
+              "At the same time, confirm the inspection date, utility cancellation, and what must be returned: keys, parking or bicycle stickers, and any equipment that came with the apartment."
+            ],
+            "bullets": [
+              "Notice period and method in your contract",
+              "Keep a record of giving notice",
+              "Inspection date and items to return"
+            ],
+            "links": []
+          },
+          {
+            "id": "inspection-day",
+            "title": "2. What happens at the final inspection",
+            "paragraphs": [
+              "At the inspection, the landlord or agency walks through the empty apartment with you, checking walls, floors, fixtures and equipment against the condition at move-in. Damage and stains are noted, meter readings are taken, and keys are returned.",
+              "Be present if you can, and bring your move-in photos and checklist. If you cannot attend, ask in advance how the inspection and key return will be handled, and get the result in writing."
+            ],
+            "bullets": [
+              "Empty rooms, checked against move-in condition",
+              "Bring move-in photos and checklist",
+              "Get the result in writing"
+            ],
+            "links": []
+          },
+          {
+            "id": "normal-wear",
+            "title": "3. Normal wear versus tenant charges",
+            "paragraphs": [
+              "As a general principle in Japan, wear from ordinary living — faded wallpaper, minor marks from furniture — is the landlord's cost, while damage from carelessness, smoking, pets or neglect can be charged to the tenant. The Ministry of Land, Infrastructure, Transport and Tourism guideline is the usual reference, but your contract, including any special clauses, also matters.",
+              "This is general information, not legal advice for your case. If a charge looks wrong, ask for the itemised basis in writing before agreeing, and consider a consumer consultation service or a professional if the amount is significant."
+            ],
+            "bullets": [
+              "Ordinary wear is generally the landlord's cost",
+              "Damage and neglect can be charged to you",
+              "Ask for an itemised basis in writing"
+            ],
+            "links": []
+          },
+          {
+            "id": "cleaning",
+            "title": "4. Clean to the scope your contract expects",
+            "paragraphs": [
+              "Clean the kitchen, bathroom, toilet, floors and windows to a normal lived-in standard, remove all belongings and rubbish, and deal with mould or grease that built up through neglect. Some contracts include a fixed cleaning fee; check whether you are paying for cleaning twice.",
+              "Photograph every room after cleaning, including inside appliances you leave behind if any. Photos taken on the inspection day are your record if questions come later."
+            ],
+            "bullets": [
+              "Kitchen, bathroom and floors to a normal standard",
+              "Check for a fixed cleaning fee in the contract",
+              "Photograph every room after cleaning"
+            ],
+            "links": []
+          },
+          {
+            "id": "disposal-storage",
+            "title": "5. Finish disposal and storage before inspection day",
+            "paragraphs": [
+              "Furniture, appliances and stored items must be gone before the inspection; leaving items behind can be charged as disposal at your cost. Work backwards: sell or give away first, book municipal oversized garbage early, and use storage only for items with a clear reuse date.",
+              "If the municipal booking cannot meet your date, compare permitted collectors, and if you will return to Japan, compare storage by total cost for the whole period. We have not verified English support for the services linked below, and applications may be in Japanese. The links below are advertising links."
+            ],
+            "bullets": [
+              "Nothing left behind at inspection",
+              "Book municipal collection early",
+              "Compare collectors or storage only if needed"
+            ],
+            "links": [
+              {
+                "label": "Leaving Japan: How to Dispose of Furniture Before You Move Out",
+                "href": "/en/guides/leaving-japan-furniture-disposal/"
+              },
+              {
+                "label": "Storage in Japan When Leaving Temporarily: Costs and How to Choose",
+                "href": "/en/guides/storage-in-japan-leaving-temporarily/"
+              }
+            ]
+          },
+          {
+            "id": "deposit",
+            "title": "6. Confirm the deposit settlement",
+            "paragraphs": [
+              "After the inspection, the landlord calculates repair and cleaning charges against your deposit and refunds the balance, or bills you if charges exceed it. Ask when the statement will arrive, what it will itemise, and which bank account the refund goes to — especially if you are leaving Japan.",
+              "Keep the statement, inspection record and photos until the settlement is finished. If you disagree with a charge, reply in writing with your photos and the itemised basis you were given."
+            ],
+            "bullets": [
+              "Statement timing and itemisation",
+              "Refund account, especially if leaving Japan",
+              "Keep records until settlement ends"
+            ],
+            "links": [
+              {
+                "label": "When the Oversized Garbage Booking Will Not Make Your Move-Out Date",
+                "href": "/en/guides/oversized-garbage-move-out-deadline/"
+              }
+            ]
+          }
+        ]
+      },
+      "ja": {
+        "title": "賃貸の退去立会いと掃除・原状回復：敷金精算までの流れ",
+        "description": "賃貸を退去するときの流れ。解約通知の期限、立会い当日の確認、通常損耗と借主負担の考え方、掃除と写真記録、敷金精算の確認点をまとめたガイドです。",
+        "lead": "敷金がどれだけ戻るかは、退去立会いで決まります。期限内に解約を伝え、掃除と写真記録をして、家具の処分や保管は立会いの日より前に終えておきましょう。",
+        "sections": [
+          {
+            "id": "notice",
+            "title": "1. 契約書の期限までに解約を伝える",
+            "paragraphs": [
+              "どれくらい前に、どのような方法で大家さんや管理会社へ伝える必要があるか、賃貸借契約書を確認してください。1〜2か月前の通知を求める契約が多く、日付と同じくらい方法も大切です。いつ、どう伝えたか記録を残しましょう。",
+              "あわせて立会いの日、電気・ガス・水道の解約、返すもの（鍵、駐車場や駐輪場のシール、備え付けの設備）も確認してください。"
+            ],
+            "bullets": [
+              "通知の期限と方法を契約書で確認",
+              "伝えた記録を残す",
+              "立会いの日と返すもの"
+            ],
+            "links": []
+          },
+          {
+            "id": "inspection-day",
+            "title": "2. 立会い当日の流れ",
+            "paragraphs": [
+              "立会いでは、空になった部屋を大家さんや管理会社と一緒に見て回り、壁・床・設備を入居時の状態と比べます。傷や汚れを記録し、メーターを確認して、鍵を返します。",
+              "できるだけ自分も立ち会い、入居時の写真とチェックリストを持っていきましょう。立ち会えない場合は、確認と鍵の返却をどうするか事前に聞き、結果を書面でもらってください。"
+            ],
+            "bullets": [
+              "空の部屋を入居時の状態と比べる",
+              "入居時の写真とチェックリストを持参",
+              "結果は書面でもらう"
+            ],
+            "links": []
+          },
+          {
+            "id": "normal-wear",
+            "title": "3. 通常損耗と借主負担の考え方",
+            "paragraphs": [
+              "一般的な考え方として、普通に暮らして生じた壁紙の日焼けや家具の跡などの通常損耗は大家さんの負担で、不注意による破損、喫煙やペットによる汚れ、手入れ不足による傷みは借主の負担になる場合があります。国土交通省のガイドラインが目安になりますが、特約を含めた契約内容も関係します。",
+              "これは一般的な情報で、個別のケースへの法的助言ではありません。請求に疑問があれば、同意する前に明細と根拠を書面で求め、金額が大きい場合は消費生活相談や専門家への相談も検討してください。"
+            ],
+            "bullets": [
+              "通常損耗は原則として大家さんの負担",
+              "破損や手入れ不足は借主負担の場合がある",
+              "明細と根拠を書面で求める"
+            ],
+            "links": []
+          },
+          {
+            "id": "cleaning",
+            "title": "4. 契約で求められる範囲まで掃除する",
+            "paragraphs": [
+              "キッチン、浴室、トイレ、床、窓を通常の暮らしの水準まできれいにし、私物とごみをすべて出し、手入れ不足で生じたカビや油汚れは落としておきましょう。契約に定額のクリーニング費用が含まれている場合は、二重に払っていないか確認してください。",
+              "掃除の後、すべての部屋を写真に撮っておきましょう。立会いの日に撮った写真が、後で疑問が出たときの記録になります。"
+            ],
+            "bullets": [
+              "キッチン・浴室・床を通常の水準に",
+              "定額クリーニング費用の有無を確認",
+              "掃除後に全室を撮影"
+            ],
+            "links": []
+          },
+          {
+            "id": "disposal-storage",
+            "title": "5. 処分と保管は立会いの日より前に終える",
+            "paragraphs": [
+              "家具、家電、預ける物は立会いの前にすべて出しておく必要があります。残していくと、処分費用を請求される場合があります。逆算して、まず売る・譲る、自治体の粗大ごみは早めに予約、保管は使う日が決まっている物だけにしましょう。",
+              "自治体の予約が間に合わない場合は許可業者を比べ、日本に戻る予定がある場合は保管を期間全体の総額で比べてください。下のリンクは広告リンクです。英語対応は未確認で、申込手続きが日本語になる場合があります。"
+            ],
+            "bullets": [
+              "立会いの日に物を残さない",
+              "自治体の収集は早めに予約",
+              "必要な場合だけ業者や保管を比べる"
+            ],
+            "links": [
+              {
+                "label": "日本を離れるときの家具処分：退去日から逆算する進め方",
+                "href": "/guides/leaving-japan-furniture-disposal/"
+              },
+              {
+                "label": "一時帰国・長期不在のときの保管：預ける物の選び方と総額の比べ方",
+                "href": "/guides/storage-in-japan-leaving-temporarily/"
+              }
+            ]
+          },
+          {
+            "id": "deposit",
+            "title": "6. 敷金の精算を確認する",
+            "paragraphs": [
+              "立会いの後、大家さんが修繕やクリーニングの費用を敷金から差し引き、残りを返金します。費用が敷金を超える場合は追加の請求になります。明細がいつ届くか、何が項目として書かれるか、返金先の口座を確認してください。日本を離れる場合は特に大切です。",
+              "精算が終わるまで、明細と立会いの記録、写真を保管しましょう。請求に納得できない場合は、写真と明細の根拠をもとに書面で返事をしてください。"
+            ],
+            "bullets": [
+              "明細の時期と項目",
+              "返金先口座（日本を離れる場合は特に）",
+              "精算が終わるまで記録を保管"
+            ],
+            "links": [
+              {
+                "label": "粗大ごみの予約が退去日に間に合わないときの選択肢",
+                "href": "/guides/oversized-garbage-move-out-deadline/"
+              }
+            ]
+          }
+        ]
+      }
     }
   },
   "products": {
@@ -2170,6 +2810,9 @@
     "sizes": [],
     "storage": [],
     "selling": [],
-    "housekeeper": []
+    "housekeeper": [],
+    "sofa": [],
+    "appliances": [],
+    "inspection": []
   }
 }
