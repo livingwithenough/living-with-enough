@@ -79,3 +79,24 @@ test('English search guides for leaving Japan, furnishing in Tokyo and apartment
   assert.ok(sizes.includes(guideRoutes.furnishing[locale]));
  }
 });
+
+test('English search guides for storage, selling furniture and hiring a housekeeper are published with approved links only',()=>{
+ const {ReaderGuide}=load('src/components/reader-guide.tsx');
+ assert.equal(guideRoutes.storage.en,'/en/guides/storage-in-japan-leaving-temporarily/');
+ assert.equal(guideRoutes.selling.en,'/en/guides/selling-used-furniture-in-japan/');
+ assert.equal(guideRoutes.housekeeper.en,'/en/guides/how-to-hire-housekeeper-japan/');
+ assert.match(readerGuides.storage.en.title,/Storage in Japan/);
+ assert.match(readerGuides.selling.en.title,/Selling Used Furniture in Japan/);
+ assert.match(readerGuides.housekeeper.en.title,/How to Hire a Housekeeper in Japan/);
+ for(const locale of ['ja','en'] as const){
+  const storage=renderToStaticMarkup(createElement(ReaderGuide,{guideKey:'storage',locale}));
+  assert.ok(storage.includes('PR'));assert.ok(storage.includes('4BIW0A+GHL6WI'));assert.ok(storage.includes('4BIYD0+C2MGDU'));
+  if(locale==='en')assert.ok(storage.includes('Japanese-language application process'));
+  const selling=renderToStaticMarkup(createElement(ReaderGuide,{guideKey:'selling',locale}));
+  assert.ok(selling.includes('PR'));assert.ok(selling.includes('brand-off'));assert.ok(selling.includes('56WW'));
+  assert.ok(!selling.includes('brandear'));assert.ok(!selling.includes('1KBI'));
+  const housekeeper=renderToStaticMarkup(createElement(ReaderGuide,{guideKey:'housekeeper',locale}));
+  assert.ok(!housekeeper.includes('px.a8.net'));assert.ok(!housekeeper.includes('0.gif'));
+  for(const html of [storage,selling,housekeeper])for(const unpublished of ['ハローストレージ','minikura','おそうじニコッと','最安'])assert.ok(!html.includes(unpublished),unpublished);
+ }
+});

@@ -6,6 +6,7 @@ import { getApprovedProduct } from '@/lib/products';
 import { readerSchema } from '@/lib/reader-seo';
 import { furnitureGuide } from '@/data/furniture-guide';
 import { ServiceOptions } from './service-options';
+import { auditServices } from '@/data/audit-services';
 // Official A8 text creatives for the oversized-garbage guide, issued after partnership approval (poimitsu/dottoAr on 2026-12-21, spacePlus on 2026-12-25). Keep the anchor and 1x1 tracking pixel exactly as issued.
 const oversizedServiceHtml={
  poimitsu:'<a href="https://px.a8.net/svt/ejp?a8mat=4BIW0A+FP0DV6+5Y1K+5YZ76" rel="nofollow">不用品回収無料一括見積もりの「ぽいみつ」</a><img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4BIW0A+FP0DV6+5Y1K+5YZ76" alt="">',
@@ -17,6 +18,14 @@ function OversizedServiceLink({locale,service,category,html,note}:{locale:Locale
  return <div className="reader-services"><p className="small">{en?'PR · Advertising: the following is an external advertising link. We may earn a commission. Confirm the service area and conditions before applying.':'PR・広告：以下は外部サイトへの広告リンクです。当サイトに報酬が発生する場合があります。申込前に対応エリアと条件を確認してください。'}</p>
  {note&&<p>{note}</p>}
  <div data-measure-service={service} data-measure-category={category} data-measure-provider="a8" data-measure-link="guide_service" className="service-purchase"><span dangerouslySetInnerHTML={{__html:html}}/></div></div>;
+}
+function BrandOffLink({locale}:{locale:Locale}) {
+ const en=locale==='en';
+ const service=auditServices.find(s=>s.id==='brand-off'&&s.status==='approved'&&s.isPublished!==false);
+ if(!service)return null;
+ return <div className="reader-services"><p className="small">{en?'PR · Advertising: the following is an external advertising link. We may earn a commission. Confirm the service area and conditions before applying.':'PR・広告：以下は外部サイトへの広告リンクです。当サイトに報酬が発生する場合があります。申込前に対応エリアと条件を確認してください。'}</p>
+ <p>{en?'BRAND OFF mail-in buying covers eligible branded bags, small goods, clothing, watches and jewelry only — not furniture or ordinary clothing. English support and foreign-resident conditions are unverified, so confirm the Japanese-language application process, identity documents and bank account requirements before sending anything.':'ブランドオフ宅配買取の対象は、ブランドバッグ・小物、ブランド洋服、ブランド時計、ブランド貴金属などです。家具や一般衣類は対象ではありません。英語対応や外国籍の方の利用条件は未確認のため、申込手続きの言語・本人確認書類・口座条件を事前に確認してください。'}</p>
+ <div data-measure-service="brand-off" data-measure-category="sell" data-measure-provider="a8" data-measure-link="guide_service" className="service-purchase"><a href={service.affiliateUrl} target="_blank" rel="sponsored nofollow noopener noreferrer">{en?'Check BRAND OFF mail-in buying conditions →':'ブランドオフ宅配買取の条件を確認する →'}</a></div></div>;
 }
 export function ReaderGuide({guideKey,locale}:{guideKey:GuideKey;locale:Locale}) {
  const en=locale==='en',c=readerGuides[guideKey][locale],path=(p:string)=>localizedPath(locale,p);
@@ -55,6 +64,9 @@ export function ReaderGuide({guideKey,locale}:{guideKey:GuideKey;locale:Locale})
  {guideKey==='oversized'&&s.id==='storage'&&<OversizedServiceLink locale={locale} service="space-plus" category="store" html={oversizedServiceHtml.spacePlus} note={en?'Space Plus operates around 280 storage locations across Japan, but availability and prices vary by location. Check a nearby location, and whether its Japanese-language application process works for you, before applying.':'スペースプラスは全国に約280店舗ありますが、空き状況や料金は店舗ごとに異なります。申込前に、近くの店舗で利用できるか確認してください。'}/>}
  {guideKey==='leaving'&&s.id==='paid-service'&&<OversizedServiceLink locale={locale} service="poimitsu" category="dispose" html={oversizedServiceHtml.poimitsu}/>}
  {guideKey==='leaving'&&s.id==='storage'&&<OversizedServiceLink locale={locale} service="space-plus" category="store" html={oversizedServiceHtml.spacePlus} note={en?'Space Plus operates around 280 storage locations across Japan, but availability and prices vary by location. Check a nearby location, and whether its Japanese-language application process works for you, before applying.':'スペースプラスは全国に約280店舗ありますが、空き状況や料金は店舗ごとに異なります。申込前に、近くの店舗で利用できるか確認してください。'}/>}
+ {guideKey==='storage'&&s.id==='storage-services'&&<OversizedServiceLink locale={locale} service="dotto-ar" category="store" html={oversizedServiceHtml.dottoAr} note={en?'English support is unverified and the application process may be in Japanese. Check the service area, unit size and total cost for your whole period before applying.':'英語対応は未確認で、申込手続きが日本語になる場合があります。対応エリア・区画の大きさ・期間全体の総額を確認してから申し込んでください。'}/>}
+ {guideKey==='storage'&&s.id==='storage-services'&&<OversizedServiceLink locale={locale} service="space-plus" category="store" html={oversizedServiceHtml.spacePlus} note={en?'Space Plus operates around 280 storage locations across Japan, but availability and prices vary by location. Check a nearby location, and whether its Japanese-language application process works for you, before applying.':'スペースプラスは全国に約280店舗ありますが、空き状況や料金は店舗ごとに異なります。申込前に、近くの店舗で利用できるか確認してください。'}/>}
+ {guideKey==='selling'&&s.id==='brand-buyback'&&<BrandOffLink locale={locale}/>}
  </section>)}
  {ids.length>0&&<section id="selected-products"><h2>{en?'Compare only what you still need':'必要な役割だけ、候補を比べる'}</h2><p>{en?'These are existing approved products, not a bundle to buy. Prices are dated records, not live quotes. Keep what already works.':'既存の承認済み商品から選んだ候補です。セット購入の推奨ではなく、価格も記録時点の情報です。使える手持ちを先に生かしてください。'}</p>{ids.map(id=>{const p=getApprovedProduct(id,locale);if(!p||p.isSample)return null;return <article key={id} className="reader-product" data-measure-product={p.id} data-measure-category={p.category} data-measure-provider={p.affiliateProvider||'none'}><h3>{p.name}</h3><p>{p.livingBenefit}</p><p className="small">{p.priceLabel||'¥'+p.price.toLocaleString('ja-JP')} · {en?'Checked: ':'価格確認日：'}{p.priceCheckedAt|| (en?'Not recorded':'未記録')}</p><p>{en?'Dimensions: ':'寸法：'}{p.dimensions}</p><ul>{p.caveats.map(n=><li key={n}>{n}</li>)}</ul><Link className="text-link" href={path('/products/'+id+'/')}>{en?'Read dimensions, delivery and purchase notes →':'寸法・配送・購入前の注意を確認する →'}</Link></article>;})}</section>}
  {guideKey==='starting'&&<section><h2>{en?'For the next furniture decision':'次に家具を選ぶときに'}</h2><p>{en?'For retailer comparisons and detailed delivery/return checks, use our furniture buying guide rather than starting another shopping list.':'販売店比較と配送・返品の詳しい確認は、英語の家具購入ガイドへ。買い物リストを増やす前に条件を確かめます。'}</p><Link className="text-link" href={furnitureGuide.path}>Where to Buy Quality Furniture in Japan →</Link></section>}

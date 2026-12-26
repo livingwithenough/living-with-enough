@@ -28,6 +28,18 @@
     "sizes": {
       "ja": "/guides/japanese-apartment-sizes/",
       "en": "/en/guides/japanese-apartment-sizes-explained/"
+    },
+    "storage": {
+      "ja": "/guides/storage-in-japan-leaving-temporarily/",
+      "en": "/en/guides/storage-in-japan-leaving-temporarily/"
+    },
+    "selling": {
+      "ja": "/guides/selling-used-furniture-in-japan/",
+      "en": "/en/guides/selling-used-furniture-in-japan/"
+    },
+    "housekeeper": {
+      "ja": "/guides/how-to-hire-housekeeper-japan/",
+      "en": "/en/guides/how-to-hire-housekeeper-japan/"
     }
   },
   "content": {
@@ -1534,6 +1546,610 @@
           }
         ]
       }
+    },
+    "storage": {
+      "en": {
+        "title": "Storage in Japan When Leaving Temporarily: Costs and How to Choose",
+        "description": "Storage in Japan when leaving temporarily: decide what is worth storing, compare trunk rooms and container storage by total cost, and check contract, access and Japanese-language application conditions before you sign.",
+        "lead": "If you will be away from Japan for a few months, storage can be cheaper than keeping an empty apartment — but only for items you will actually use again. Start by shrinking the list, then compare the total cost for the whole period, not the monthly price alone.",
+        "sections": [
+          {
+            "id": "worth-storing",
+            "title": "1. First decide what is worth storing",
+            "paragraphs": [
+              "Storage is worth paying for when replacing the item later would cost more than the total storage fee, or when the item cannot be replaced. For everything else, selling, giving away or disposing of it before you leave is usually simpler and cheaper.",
+              "Write down a return date for each item. If you cannot name when you will use it again, it probably does not belong in paid storage."
+            ],
+            "bullets": [
+              "Items with a clear reuse date after you return",
+              "Documents and valuables need a different, safer arrangement",
+              "Bulky low-value furniture rarely justifies many months of fees"
+            ],
+            "links": []
+          },
+          {
+            "id": "types",
+            "title": "2. Know the main types of storage in Japan",
+            "paragraphs": [
+              "A trunk room is an indoor rental storage unit, often in a building with controlled access. A container trunk is an outdoor container, often cheaper per size but exposed to temperature changes. Box-type delivery storage charges per box and suits small items, while some services collect and return items on request.",
+              "For furniture, check the door size, ceiling height and whether a bed or sofa fits through the entrance, not only the floor area. For clothes, books and electronics, ask about humidity and temperature conditions."
+            ],
+            "bullets": [
+              "Indoor trunk room: better conditions, usually higher price",
+              "Outdoor container: larger and cheaper, check heat and moisture",
+              "Per-box delivery storage: flexible for small items, fees add up by box"
+            ],
+            "links": []
+          },
+          {
+            "id": "total-cost",
+            "title": "3. Compare the total cost, not the monthly price",
+            "paragraphs": [
+              "Multiply the monthly fee by the number of months, then add the initial costs: administration or contract fees, a deposit or key money if any, insurance, transport to and from the unit, and any minimum contract period. A low monthly price can still be expensive over a year.",
+              "Also compare against the alternatives: keeping your apartment, asking your landlord about a temporary absence, or selling and rebuying. The right answer depends on your rent and how long you will be away."
+            ],
+            "bullets": [
+              "Monthly fee × months, plus initial fees and transport",
+              "Minimum contract period and cancellation notice",
+              "What happens if you return earlier or later than planned"
+            ],
+            "links": []
+          },
+          {
+            "id": "contract",
+            "title": "4. Check the contract before you sign",
+            "paragraphs": [
+              "Read how the contract renews, how far in advance you must give notice to cancel, and what happens if a payment is missed. Ask who can access the unit while you are away, and whether a friend or family member can retrieve items for you.",
+              "We have not verified English support for the storage services linked from this site. The application and contract process may be in Japanese, so confirm the language, identity documents and payment method before you rely on a service."
+            ],
+            "bullets": [
+              "Renewal and cancellation notice period",
+              "Access hours and whether someone else can enter for you",
+              "Identity documents, address and payment method required"
+            ],
+            "links": []
+          },
+          {
+            "id": "prepare",
+            "title": "5. Prepare items so they survive storage",
+            "paragraphs": [
+              "Clean and dry everything before it goes in. Moisture left in a sofa, mattress or box of clothes can turn into mould over a few months, especially in an outdoor container. Use breathable covers for furniture and sealed boxes for small items.",
+              "Photograph the contents and keep an inventory outside the unit. Do not store food, flammables, cash or anything the contract prohibits."
+            ],
+            "bullets": [
+              "Clean, dry, then cover furniture",
+              "Label boxes by room and contents",
+              "Keep an inventory and photos outside the unit"
+            ],
+            "links": []
+          },
+          {
+            "id": "storage-services",
+            "title": "6. Compare storage services only after the list is short",
+            "paragraphs": [
+              "Once you know the volume and the period, compare a small number of services near where you will return. Availability and prices vary by location, so check a specific unit rather than a headline price. The services below are advertising links; we have not verified English support, and the application process may be in Japanese."
+            ],
+            "bullets": [
+              "Confirm the exact unit size, door size and access hours",
+              "Ask for the total cost for your whole period in writing",
+              "Check cancellation terms before paying initial fees"
+            ],
+            "links": [
+              {
+                "label": "Leaving Japan: How to Dispose of Furniture Before You Move Out",
+                "href": "/en/guides/leaving-japan-furniture-disposal/"
+              },
+              {
+                "label": "Furnishing an Apartment in Tokyo: Rent, Buy Used, or Buy New?",
+                "href": "/en/guides/furnishing-apartment-tokyo/"
+              }
+            ]
+          }
+        ]
+      },
+      "ja": {
+        "title": "一時帰国・長期不在のときの保管：預ける物の選び方と総額の比べ方",
+        "description": "一時的に日本を離れるときのトランクルーム・コンテナ保管の選び方。預ける価値のある物を絞り、月額ではなく期間全体の総額で比べ、契約条件を確認してから申し込むためのガイドです。",
+        "lead": "数か月日本を離れるなら、空き部屋を借り続けるより保管のほうが安い場合があります。ただし、戻ってから本当に使う物だけに限ります。まず預ける物を減らし、月額ではなく期間全体の総額で比べましょう。",
+        "sections": [
+          {
+            "id": "worth-storing",
+            "title": "1. まず、預ける価値のある物を絞る",
+            "paragraphs": [
+              "保管料を払う価値があるのは、買い直すより保管の総額が安い物、または買い直せない物です。それ以外は、出発前に売る・譲る・処分するほうが簡単で安く済むことが多いです。",
+              "物ごとに、戻ってから使う日を書き出してください。使う日が決められない物は、有料保管には向いていない可能性が高いです。"
+            ],
+            "bullets": [
+              "戻ったあとに使う日が決まっている物",
+              "書類・貴重品は別の安全な預け先を考える",
+              "かさばる割に価値の低い家具は、数か月の保管料に見合わないことが多い"
+            ],
+            "links": []
+          },
+          {
+            "id": "types",
+            "title": "2. 保管の種類を知る",
+            "paragraphs": [
+              "トランクルームは屋内のレンタル収納で、入退室管理がある建物が多いです。コンテナトランクは屋外コンテナで、広さの割に安い一方、温度変化の影響を受けます。宅配型は箱単位の料金で小物向きです。",
+              "家具を預ける場合は、床面積だけでなく入口の幅・高さ、ベッドやソファが通るかを確認してください。衣類・本・家電は湿度と温度の条件も聞いておきましょう。"
+            ],
+            "bullets": [
+              "屋内トランクルーム：条件はよいが料金は高め",
+              "屋外コンテナ：広くて安いが、暑さと湿気を確認",
+              "宅配型（箱単位）：小物に柔軟だが、箱数で料金が増える"
+            ],
+            "links": []
+          },
+          {
+            "id": "total-cost",
+            "title": "3. 月額ではなく総額で比べる",
+            "paragraphs": [
+              "月額料金に月数を掛け、初期費用（契約事務手数料、敷金・保証金、保険料）、搬入・搬出の運搬費、最低契約期間を足してください。月額が安く見えても、1年では高くなることがあります。",
+              "部屋を借り続ける場合、売って買い直す場合とも比べてください。正解は家賃と不在期間で変わります。"
+            ],
+            "bullets": [
+              "月額×月数＋初期費用＋運搬費",
+              "最低契約期間と解約の予告期間",
+              "早く戻る・遅く戻る場合の扱い"
+            ],
+            "links": []
+          },
+          {
+            "id": "contract",
+            "title": "4. 契約前に条件を確認する",
+            "paragraphs": [
+              "契約の更新方法、解約に必要な予告期間、支払いが遅れた場合の扱いを確認してください。不在中に誰が入室できるか、家族や友人が荷物を取り出せるかも聞いておきましょう。",
+              "当サイトで案内する保管サービスの英語対応は未確認です。申込や契約が日本語になる場合があるため、言語・本人確認書類・支払い方法を事前に確認してください。"
+            ],
+            "bullets": [
+              "更新と解約予告の期間",
+              "利用可能時間と、本人以外が入れるか",
+              "本人確認書類・住所・支払い方法の条件"
+            ],
+            "links": []
+          },
+          {
+            "id": "prepare",
+            "title": "5. 保管に耐える状態にして預ける",
+            "paragraphs": [
+              "預ける前に掃除して乾かしてください。ソファやマットレス、衣類の箱に湿気が残ると、数か月でカビの原因になります。特に屋外コンテナでは注意が必要です。家具には通気性のあるカバーを、小物は密閉できる箱を使ってください。",
+              "中身を写真に撮り、目録は保管場所の外に持っておきましょう。食品・引火物・現金など、契約で禁止された物は預けないでください。"
+            ],
+            "bullets": [
+              "掃除して乾かしてからカバーをかける",
+              "箱には部屋と中身を書く",
+              "目録と写真は手元に残す"
+            ],
+            "links": []
+          },
+          {
+            "id": "storage-services",
+            "title": "6. 物を絞ってから、保管サービスを比べる",
+            "paragraphs": [
+              "量と期間が決まってから、戻る場所の近くのサービスを少数だけ比べてください。空き状況や料金は店舗ごとに異なるため、表示価格ではなく具体的な区画で確認しましょう。以下は広告リンクです。英語対応は未確認で、申込手続きが日本語になる場合があります。"
+            ],
+            "bullets": [
+              "区画の寸法・入口の大きさ・利用可能時間を確認",
+              "期間全体の総額を書面で確認",
+              "初期費用を払う前に解約条件を確認"
+            ],
+            "links": [
+              {
+                "label": "日本を離れるときの家具処分：退去日から逆算する進め方",
+                "href": "/guides/leaving-japan-furniture-disposal/"
+              },
+              {
+                "label": "東京で部屋を整える：レンタル・中古・新品の選び方",
+                "href": "/guides/furnishing-apartment-tokyo/"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "selling": {
+      "en": {
+        "title": "Selling Used Furniture in Japan: Where It Works and What to Check",
+        "description": "Selling used furniture in Japan: give away or sell to people first, then secondhand shops and buyback services. Check accepted categories, pickup fees, identity requirements and timing before you rely on a sale.",
+        "lead": "Used furniture in Japan often sells for less than people expect, and some items are refused altogether. The reliable order is: offer it to people first, then ask secondhand shops, and keep a disposal backup with a firm deadline.",
+        "sections": [
+          {
+            "id": "expectations",
+            "title": "1. Set expectations before you list anything",
+            "paragraphs": [
+              "Secondhand furniture prices depend on brand, condition, age and how easily the shop can resell the piece. Flat-pack and no-brand furniture may be valued at very little, or refused, even in good condition. A sale is a bonus, not a plan to depend on.",
+              "Decide your deadline first. If the item has not sold by that date, it moves to the giveaway or disposal list while you still have time to book municipal oversized garbage."
+            ],
+            "bullets": [
+              "Brand, condition and age decide most of the value",
+              "Set a firm deadline, with a disposal backup",
+              "Photograph the item with dimensions and any damage"
+            ],
+            "links": []
+          },
+          {
+            "id": "people-first",
+            "title": "2. Offer it to people first",
+            "paragraphs": [
+              "Friends, colleagues, neighbours and community or expat groups are often the fastest route, especially for free or low-priced items. A successful handover costs nothing and avoids transport fees.",
+              "State the dimensions, condition, pickup location and whether the recipient must carry the item out. Agree on a pickup date, and say clearly what happens if they cannot come."
+            ],
+            "bullets": [
+              "Dimensions, condition and pickup conditions in the listing",
+              "Whether you can help carry it out, and elevator rules",
+              "A backup date if the first person cancels"
+            ],
+            "links": []
+          },
+          {
+            "id": "secondhand-shops",
+            "title": "3. Ask secondhand shops what they accept",
+            "paragraphs": [
+              "Secondhand shops that buy furniture usually assess items by photo or visit, and may charge for pickup or refuse items that are hard to resell. Ask which categories they accept, whether pickup is free, and how the price is decided before you book.",
+              "Selling to a shop requires identity verification under Japan's secondhand goods rules. Check which identity document a foreign resident can use, and whether the name and address must match your current registration."
+            ],
+            "bullets": [
+              "Accepted categories, brands and condition standards",
+              "Pickup fee, and whether refusal at the door costs anything",
+              "Identity document required for the sale"
+            ],
+            "links": []
+          },
+          {
+            "id": "online",
+            "title": "4. Selling online: fees, shipping and safety",
+            "paragraphs": [
+              "Marketplace apps can reach more buyers, but large furniture is usually pickup-only, which limits your audience to your area. Include platform fees, packaging and your time in the calculation, and be careful with messages that try to move payment outside the platform.",
+              "For small, shippable items, compare the expected price after fees and shipping with simply giving the item away. Your time has value too."
+            ],
+            "bullets": [
+              "Pickup-only listings reach only nearby buyers",
+              "Platform fees and shipping reduce the final amount",
+              "Keep payment and messages inside the platform"
+            ],
+            "links": []
+          },
+          {
+            "id": "brand-buyback",
+            "title": "5. Branded items are a separate route",
+            "paragraphs": [
+              "Branded bags, watches, jewellery and clothing are handled by specialist buyback services rather than furniture shops. Check the accepted brands and categories first; a service that buys branded goods does not buy furniture or ordinary clothing.",
+              "The service below is an advertising link. We have not verified English support or foreign-resident conditions, so confirm the application language, identity documents and bank account requirements before sending anything."
+            ],
+            "bullets": [
+              "Accepted brands and categories, checked in advance",
+              "Identity, address and bank account requirements",
+              "Return procedure if you do not accept the valuation"
+            ],
+            "links": []
+          },
+          {
+            "id": "backup",
+            "title": "6. Keep a disposal backup until the money is in hand",
+            "paragraphs": [
+              "Until an item is actually collected and paid for, keep your disposal options open. Book municipal oversized garbage early enough that a failed sale does not become an emergency in your final week.",
+              "If the deadline is already close, read the move-out guides below and compare permitted collectors only when the municipal route cannot meet your date."
+            ],
+            "bullets": [
+              "Municipal booking date compared with your deadline",
+              "Retailer take-back when buying a replacement",
+              "Permitted collectors as a last resort, with written estimates"
+            ],
+            "links": [
+              {
+                "label": "Leaving Japan: How to Dispose of Furniture Before You Move Out",
+                "href": "/en/guides/leaving-japan-furniture-disposal/"
+              },
+              {
+                "label": "How to Dispose of Furniture and Unwanted Items in Japan",
+                "href": "/en/guides/dispose-furniture-japan/"
+              }
+            ]
+          }
+        ]
+      },
+      "ja": {
+        "title": "中古家具を売る：譲る・買取・処分の順番と確認点",
+        "description": "中古家具を売るときの進め方。まず人に譲る・売る、次にリサイクルショップや買取サービスへ。対象品目・出張費・本人確認・期限を確認し、処分の代替案も用意するためのガイドです。",
+        "lead": "中古家具は思ったより安くしか売れなかったり、買取を断られたりすることがあります。確実な順番は、まず人に譲る・売る、次に買取店へ聞く、そして期限を決めて処分の代替案を用意しておくことです。",
+        "sections": [
+          {
+            "id": "expectations",
+            "title": "1. 出品前に、期待値を調整する",
+            "paragraphs": [
+              "中古家具の価格は、ブランド・状態・年数・店が売りやすいかどうかで決まります。組み立て家具やノーブランドの家具は、状態がよくても評価が低い、または買取対象外になることがあります。売却は当てにする収入ではなく、うまくいけばよいものと考えてください。",
+              "先に期限を決めましょう。その日までに売れなければ、自治体の粗大ごみ予約に間に合ううちに、譲渡・処分のリストへ移します。"
+            ],
+            "bullets": [
+              "ブランド・状態・年数が価格の大半を決める",
+              "期限を決め、処分の代替案を用意する",
+              "寸法と傷が分かる写真を撮る"
+            ],
+            "links": []
+          },
+          {
+            "id": "people-first",
+            "title": "2. まず、人に譲る・売る",
+            "paragraphs": [
+              "友人・同僚・近所の人、地域や外国人コミュニティのグループは、無料や低価格の品では一番早いことが多いです。引き渡しが成立すれば費用はかからず、運搬費も不要です。",
+              "寸法・状態・受け渡し場所、相手が搬出する必要があるかを明記してください。受け渡し日を決め、来られなくなった場合の扱いも伝えておきましょう。"
+            ],
+            "bullets": [
+              "寸法・状態・受け渡し条件を書く",
+              "搬出の手伝い可否と、エレベーターのルール",
+              "最初の相手がキャンセルした場合の代替日"
+            ],
+            "links": []
+          },
+          {
+            "id": "secondhand-shops",
+            "title": "3. 買取店に対象品目を聞く",
+            "paragraphs": [
+              "家具を買い取るリサイクルショップは、写真や訪問で査定し、出張費がかかる場合や、売りにくい品を断る場合があります。予約前に、対象カテゴリ、出張費の有無、価格の決め方を聞いてください。",
+              "買取店への売却では、古物営業法に基づく本人確認が必要です。使える本人確認書類と、現住所との一致条件を確認しましょう。"
+            ],
+            "bullets": [
+              "対象カテゴリ・ブランド・状態の基準",
+              "出張費と、現地で断られた場合の費用",
+              "売却に必要な本人確認書類"
+            ],
+            "links": []
+          },
+          {
+            "id": "online",
+            "title": "4. ネットで売る場合：手数料・送料・安全",
+            "paragraphs": [
+              "フリマアプリは買い手が増えますが、大型家具は引き取り限定になることが多く、相手は近くの人に限られます。手数料・梱包・自分の時間を差し引いて考え、アプリ外の支払いへ誘導するメッセージには注意してください。",
+              "送れる小物は、手数料と送料を引いた手取りと、譲ってしまう場合を比べてください。自分の時間にも価値があります。"
+            ],
+            "bullets": [
+              "引き取り限定では、近くの買い手だけが対象",
+              "手数料と送料で手取りは減る",
+              "支払いと連絡はアプリ内で完結させる"
+            ],
+            "links": []
+          },
+          {
+            "id": "brand-buyback",
+            "title": "5. ブランド品は別の窓口へ",
+            "paragraphs": [
+              "ブランドバッグ・時計・貴金属・ブランド衣類は、家具の買取店ではなく専門の買取サービスが扱います。対象ブランドと品目を先に確認してください。ブランド品買取のサービスは、家具や一般衣類を買い取るものではありません。",
+              "以下のサービスは広告リンクです。英語対応や外国籍の方の利用条件は未確認のため、申込の言語・本人確認書類・口座条件を、送る前に確認してください。"
+            ],
+            "bullets": [
+              "対象ブランド・品目を事前に確認",
+              "本人確認・住所・口座の条件",
+              "査定額に納得できない場合の返却手続き"
+            ],
+            "links": []
+          },
+          {
+            "id": "backup",
+            "title": "6. 入金まで、処分の代替案を残す",
+            "paragraphs": [
+              "品物が実際に引き取られ、支払いが済むまでは、処分の選択肢を残しておいてください。売れなかったときに最終週で慌てないよう、自治体の粗大ごみ予約は早めに確認しましょう。",
+              "期限が近い場合は、下記の退去ガイドを読んで、自治体で間に合わない場合だけ許可業者を比べてください。"
+            ],
+            "bullets": [
+              "自治体の予約日と期限の比較",
+              "買い替え時の販売店引取り",
+              "最後の手段としての許可業者（書面の見積りで比較）"
+            ],
+            "links": [
+              {
+                "label": "日本を離れるときの家具処分：退去日から逆算する進め方",
+                "href": "/guides/leaving-japan-furniture-disposal/"
+              },
+              {
+                "label": "引っ越し前の不用品整理：売る・処分する・預けるの選び方",
+                "href": "/guides/moving-and-unwanted-items/"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "housekeeper": {
+      "en": {
+        "title": "How to Hire a Housekeeper in Japan: Options, Costs and Checks",
+        "description": "How to hire a housekeeper in Japan: platform services, agencies and direct hire compared. Check the contract type, scope, cancellation terms, insurance and language support before you book.",
+        "lead": "Hiring help at home in Japan usually means choosing between a platform service, an agency, or employing someone directly. The right choice depends on how often you need help, which tasks matter, and how much management you want to do yourself.",
+        "sections": [
+          {
+            "id": "options",
+            "title": "1. Know the three main options",
+            "paragraphs": [
+              "A platform or housekeeping service sends a staff member for a set time, with booking, payment and replacement handled by the company. An agency introduces a housekeeper who may work for you on a regular schedule. Direct hire means you become the employer, with the most control and the most responsibility.",
+              "For a first trial, a service with single-session booking is usually the lowest-commitment way to learn what help you actually need."
+            ],
+            "bullets": [
+              "Service: company manages booking, payment and replacements",
+              "Agency: introduction to a regular housekeeper",
+              "Direct hire: you are the employer, with legal duties to check"
+            ],
+            "links": []
+          },
+          {
+            "id": "scope",
+            "title": "2. Define the scope before comparing prices",
+            "paragraphs": [
+              "Write down the tasks, rooms, frequency and time per visit. Cleaning, laundry, cooking, childcare and errands are different services, and not every provider covers all of them. A clear scope makes quotes comparable and avoids disappointment on the day.",
+              "Note what is excluded: high places, heavy furniture, mould treatment, or care for children and elderly family members often need separate arrangements or qualifications."
+            ],
+            "bullets": [
+              "Tasks, rooms and frequency, written down",
+              "What is included and excluded in the price",
+              "Supplies and equipment: yours or theirs"
+            ],
+            "links": []
+          },
+          {
+            "id": "costs",
+            "title": "3. Compare the total cost, including fees",
+            "paragraphs": [
+              "Compare the hourly or per-visit price together with transport fees, minimum hours, weekend or evening surcharges, and cancellation charges. Regular plans may be cheaper per visit but commit you to a schedule.",
+              "Ask what happens when the assigned person is ill or unavailable, and whether a replacement or a refund is offered. The cheapest hourly price is not helpful if visits are often cancelled."
+            ],
+            "bullets": [
+              "Per-visit total: time, transport, surcharges",
+              "Minimum hours and regular-plan commitment",
+              "Cancellation deadline and charge"
+            ],
+            "links": []
+          },
+          {
+            "id": "contract",
+            "title": "4. Check the contract type and who employs the person",
+            "paragraphs": [
+              "Ask who the employer is: the company, an agency, or you. In Japan, worker dispatch and employment placement are regulated activities, and the contract type decides who is responsible for insurance, taxes and problems during work.",
+              "If you hire directly, check your obligations as an employer, including insurance and withholding, and confirm the person is legally allowed to do this work. This guide is general information, not legal advice; confirm details with the provider or a professional."
+            ],
+            "bullets": [
+              "Who employs the housekeeper, in writing",
+              "Insurance for accidents and damage",
+              "What happens if something is broken or someone is injured"
+            ],
+            "links": []
+          },
+          {
+            "id": "language",
+            "title": "5. Confirm language support honestly",
+            "paragraphs": [
+              "English support varies widely and is often limited to booking pages or a subset of staff. We have not verified English support for housekeeping services, so confirm the language used for booking, instructions on the day, and problem resolution before you rely on it.",
+              "Written instructions with photos of each room help in any language. Agree in advance how you will communicate changes or concerns."
+            ],
+            "bullets": [
+              "Language for booking, the visit itself, and problems",
+              "Written task list with photos",
+              "How schedule changes are communicated"
+            ],
+            "links": []
+          },
+          {
+            "id": "trial",
+            "title": "6. Start with a trial, then decide",
+            "paragraphs": [
+              "Book one session with a clear task list, be present if possible, and review the result against the scope you agreed. Note what took longer than expected and adjust the time or tasks before committing to a regular plan.",
+              "Keep valuables and private documents put away, agree on key handling, and decide how feedback will be given. A good regular arrangement is built on a clear scope and predictable communication."
+            ],
+            "bullets": [
+              "One trial session before a regular plan",
+              "Key handling and privacy agreed in advance",
+              "Review the scope and time after the first visit"
+            ],
+            "links": [
+              {
+                "label": "Furnishing an Apartment in Tokyo: Rent, Buy Used, or Buy New?",
+                "href": "/en/guides/furnishing-apartment-tokyo/"
+              },
+              {
+                "label": "Starting a Home in Japan: What You Actually Need",
+                "href": "/en/guides/starting-a-home-in-japan/"
+              }
+            ]
+          }
+        ]
+      },
+      "ja": {
+        "title": "家政婦・家事代行の頼み方：選択肢・費用・契約の確認点",
+        "description": "家政婦や家事代行を頼むときの選び方。サービス会社・紹介・直接雇用を比べ、契約形態・作業範囲・キャンセル条件・保険・言語対応を確認してから予約するためのガイドです。",
+        "lead": "家事の手伝いを頼む方法は、大きく分けてサービス会社、紹介、直接雇用の3つです。頻度、頼みたい作業、自分で管理する手間のバランスで選びましょう。",
+        "sections": [
+          {
+            "id": "options",
+            "title": "1. 3つの選択肢を知る",
+            "paragraphs": [
+              "家事代行サービスは、決まった時間にスタッフが来て、予約・支払い・交代の手配を会社が行います。紹介型は、定期的に来てくれる家政婦さんを紹介してもらう形です。直接雇用は自分が雇用主になり、自由度が高い分、責任も増えます。",
+              "初めてなら、単発で予約できるサービスで、自分に必要な手伝いを見極めるのが無理のない始め方です。"
+            ],
+            "bullets": [
+              "サービス会社：予約・支払い・交代を会社が管理",
+              "紹介型：定期的に来る人を紹介してもらう",
+              "直接雇用：自分が雇用主になり、法的な義務の確認が必要"
+            ],
+            "links": []
+          },
+          {
+            "id": "scope",
+            "title": "2. 価格の前に、作業範囲を決める",
+            "paragraphs": [
+              "作業内容、部屋、頻度、1回の時間を書き出してください。掃除、洗濯、料理、子どもの世話、買い物代行は別のサービスで、すべてに対応する会社ばかりではありません。範囲が明確だと見積りが比べやすくなります。",
+              "高所作業、重い家具の移動、カビ取り、子どもや高齢の家族の介護などは、対象外だったり別の資格・手配が必要だったりします。"
+            ],
+            "bullets": [
+              "作業・部屋・頻度を書き出す",
+              "価格に含まれるもの、含まれないもの",
+              "道具・洗剤はどちらが用意するか"
+            ],
+            "links": []
+          },
+          {
+            "id": "costs",
+            "title": "3. 交通費やキャンセル料まで含めた総額で比べる",
+            "paragraphs": [
+              "時間単価や1回料金だけでなく、交通費、最低利用時間、土日・夜間の割増、キャンセル料を合わせて比べてください。定期プランは1回あたりが安くても、スケジュールの約束が発生します。",
+              "担当者が体調不良で来られない場合に、交代スタッフが来るのか返金になるのかも聞いておきましょう。単価が安くても、欠席が多いと困ります。"
+            ],
+            "bullets": [
+              "1回の総額：時間・交通費・割増",
+              "最低利用時間と定期プランの約束",
+              "キャンセルの期限と料金"
+            ],
+            "links": []
+          },
+          {
+            "id": "contract",
+            "title": "4. 契約形態と、雇用主が誰かを確認する",
+            "paragraphs": [
+              "雇用主が会社なのか、紹介先なのか、自分なのかを確認してください。日本では労働者派遣や有料職業紹介は規制のある事業で、契約形態によって保険・税金・作業中のトラブルの責任が変わります。",
+              "直接雇用の場合は、雇用主としての義務（保険や源泉徴収など）と、その人がその仕事をできる在留資格かどうかを確認してください。このガイドは一般的な情報であり、法的助言ではありません。詳細は事業者や専門家に確認しましょう。"
+            ],
+            "bullets": [
+              "雇用主が誰か、書面で確認",
+              "事故・破損への保険",
+              "物が壊れた場合、けがをした場合の扱い"
+            ],
+            "links": []
+          },
+          {
+            "id": "language",
+            "title": "5. 言語対応を正直に確認する",
+            "paragraphs": [
+              "英語対応は会社によって大きく異なり、予約画面だけ、または一部のスタッフだけという場合もあります。当サイトでは家事代行サービスの英語対応は未確認のため、予約・当日の指示・トラブル時の連絡で使える言語を、頼る前に確認してください。",
+              "部屋の写真付きの作業リストは、どの言語でも役立ちます。変更や相談の連絡方法も事前に決めておきましょう。"
+            ],
+            "bullets": [
+              "予約・当日・トラブル時の言語",
+              "写真付きの作業リスト",
+              "日程変更の連絡方法"
+            ],
+            "links": []
+          },
+          {
+            "id": "trial",
+            "title": "6. まず試してから、定期にするか決める",
+            "paragraphs": [
+              "作業リストを明確にして1回予約し、できれば在宅して、決めた範囲と結果を見比べてください。時間がかかった作業を記録し、定期プランの前に時間や内容を調整しましょう。",
+              "貴重品や私的な書類は片付け、鍵の扱いと、感想・要望の伝え方を決めておきましょう。よい定期契約は、明確な範囲と予測できる連絡から生まれます。"
+            ],
+            "bullets": [
+              "定期の前に、まず1回試す",
+              "鍵の扱いとプライバシーを事前に決める",
+              "初回後に範囲と時間を見直す"
+            ],
+            "links": [
+              {
+                "label": "東京で部屋を整える：レンタル・中古・新品の選び方",
+                "href": "/guides/furnishing-apartment-tokyo/"
+              },
+              {
+                "label": "日本で新生活を始める：最初に必要なもの、あとで選ぶもの",
+                "href": "/guides/starting-a-home/"
+              }
+            ]
+          }
+        ]
+      }
     }
   },
   "products": {
@@ -1551,6 +2167,9 @@
     "oversized": [],
     "leaving": [],
     "furnishing": [],
-    "sizes": []
+    "sizes": [],
+    "storage": [],
+    "selling": [],
+    "housekeeper": []
   }
 }

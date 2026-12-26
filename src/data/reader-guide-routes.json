@@ -26,5 +26,17 @@
   "sizes": {
     "ja": "/guides/japanese-apartment-sizes/",
     "en": "/en/guides/japanese-apartment-sizes-explained/"
+  },
+  "storage": {
+    "ja": "/guides/storage-in-japan-leaving-temporarily/",
+    "en": "/en/guides/storage-in-japan-leaving-temporarily/"
+  },
+  "selling": {
+    "ja": "/guides/selling-used-furniture-in-japan/",
+    "en": "/en/guides/selling-used-furniture-in-japan/"
+  },
+  "housekeeper": {
+    "ja": "/guides/how-to-hire-housekeeper-japan/",
+    "en": "/en/guides/how-to-hire-housekeeper-japan/"
   }
 }
