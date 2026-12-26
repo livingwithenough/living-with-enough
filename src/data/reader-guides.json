@@ -16,6 +16,18 @@
     "oversized": {
       "ja": "/guides/oversized-garbage-move-out-deadline/",
       "en": "/en/guides/oversized-garbage-move-out-deadline/"
+    },
+    "leaving": {
+      "ja": "/guides/leaving-japan-furniture-disposal/",
+      "en": "/en/guides/leaving-japan-furniture-disposal/"
+    },
+    "furnishing": {
+      "ja": "/guides/furnishing-apartment-tokyo/",
+      "en": "/en/guides/furnishing-apartment-tokyo/"
+    },
+    "sizes": {
+      "ja": "/guides/japanese-apartment-sizes/",
+      "en": "/en/guides/japanese-apartment-sizes-explained/"
     }
   },
   "content": {
@@ -830,6 +842,698 @@
           }
         ]
       }
+    },
+    "leaving": {
+      "en": {
+        "title": "Leaving Japan: How to Dispose of Furniture Before You Move Out",
+        "description": "Leaving Japan furniture disposal, step by step: sell or give away first, book municipal oversized garbage, handle appliances separately, and compare permitted collectors or storage only when the deadline requires it.",
+        "lead": "When you leave Japan, furniture disposal is a scheduling problem before it is a shopping problem. Work backwards from the day you return the keys, use the free and low-cost routes first, and keep a paid service as a backup rather than the first step.",
+        "sections": [
+          {
+            "id": "timeline",
+            "title": "1. Count backwards from your move-out date",
+            "paragraphs": [
+              "Start as soon as your leaving date is roughly fixed. Municipal oversized garbage bookings, resale valuations and giveaway pickups all depend on other people's calendars, and none of them can be assumed to fit into the final few days.",
+              "A workable rhythm is: eight weeks out, inventory everything; four weeks out, finish selling and giving away the large pieces; two weeks out, confirm the municipal booking or a backup; in the final week, only small items and cleaning should remain."
+            ],
+            "bullets": [
+              "The exact date and time you must return the keys",
+              "Large items first: bed, sofa, table, fridge, washing machine",
+              "Items you will ship home, store, sell, give away or dispose of",
+              "Building rules for elevator bookings and shared-area use"
+            ],
+            "links": []
+          },
+          {
+            "id": "sell-give",
+            "title": "2. Sell or give away what is still useful, first",
+            "paragraphs": [
+              "Anything in good condition is easier to pass on while you still have time to answer messages and arrange a pickup. Friends, colleagues, community groups and secondhand shops are worth trying before disposal, because a successful handover costs you nothing and keeps a usable item in use.",
+              "Be honest about condition, dimensions and pickup location, and set a deadline after which the item moves to the disposal list. For branded bags, watches and similar valuables, a specialist buyback service may be an option; check accepted categories and identity requirements first. We have not verified English support for the commercial services linked from this site, so confirm the application language before you rely on one."
+            ],
+            "bullets": [
+              "Photograph each item with its dimensions",
+              "State whether the recipient must carry it out themselves",
+              "Set a firm handover deadline, with a disposal backup",
+              "Check what identity document a foreign resident can use for buyback"
+            ],
+            "links": [
+              {
+                "label": "How to Dispose of Furniture and Unwanted Items in Japan",
+                "href": "/en/guides/dispose-furniture-japan/"
+              }
+            ]
+          },
+          {
+            "id": "municipal",
+            "title": "3. Book municipal oversized garbage early",
+            "paragraphs": [
+              "For furniture that cannot be sold or given away, your municipality's oversized garbage collection is usually the lowest-cost route. Items, size limits, fees and booking methods differ by municipality, so check the official page for where you live rather than a general summary.",
+              "You typically book a date, buy the required disposal stickers, and place the item at the designated spot on the morning of collection. If the earliest available date falls after your move-out, read the deadline guide below before paying for a private service."
+            ],
+            "bullets": [
+              "Whether your item counts as oversized garbage in your municipality",
+              "The fee and where to buy disposal stickers",
+              "The earliest booking date, compared with your move-out date",
+              "Where items must be placed, and by what time"
+            ],
+            "links": [
+              {
+                "label": "When the Oversized Garbage Booking Will Not Make Your Move-Out Date",
+                "href": "/en/guides/oversized-garbage-move-out-deadline/"
+              }
+            ]
+          },
+          {
+            "id": "appliances",
+            "title": "4. Treat large appliances as a separate route",
+            "paragraphs": [
+              "Air conditioners, televisions, refrigerators, freezers and washing machines are generally handled under Japan's home appliance recycling system, not as ordinary oversized garbage. Retailers and designated collection routes are involved, and a recycling fee plus transport may apply.",
+              "If the appliance came with the apartment, it is not yours to dispose of. Confirm with your landlord or agent which items belong to the property before booking anything."
+            ],
+            "bullets": [
+              "Which appliances are yours, and which belong to the landlord",
+              "The recycling fee and transport charge for each item",
+              "Whether a retailer take-back route is available to you",
+              "Removal work, such as air-conditioner removal, booked separately if needed"
+            ],
+            "links": []
+          },
+          {
+            "id": "paid-service",
+            "title": "5. If the date will not work, compare permitted collectors",
+            "paragraphs": [
+              "Household waste collection in Japan involves a municipal general waste treatment business permit or a municipal commission. An industrial waste permit or a secondhand dealer permit alone does not authorize household waste collection, so ask which permission a company holds for your municipality.",
+              "When the deadline, volume or carrying items out is the real problem, comparing free estimates is one option. Applications may not be accepted outside the service area, and the application process may be in Japanese; check both before you plan around a service."
+            ],
+            "bullets": [
+              "The permit or municipal commission the company holds",
+              "What the estimate covers: carrying out, loading, disposal fees",
+              "Conditions for additional fees and cancellation",
+              "Whether the work date can meet your move-out date, in writing"
+            ],
+            "links": []
+          },
+          {
+            "id": "storage",
+            "title": "6. Store only what you will genuinely use again",
+            "paragraphs": [
+              "If you may return to Japan, storage can be reasonable for a small number of items you would otherwise have to replace. Compare the total cost over the whole storage period, not just the monthly fee, and decide the date by which you will either use the items again or let them go.",
+              "Space Plus operates around 280 storage locations across Japan, but availability and prices vary by location. Check a nearby location, and whether its Japanese-language application process works for you, before applying."
+            ],
+            "bullets": [
+              "Total cost for the full period, including initial fees",
+              "Access hours and how you retrieve items from overseas",
+              "What happens if payments stop while you are abroad",
+              "A review date: keep, ship or dispose"
+            ],
+            "links": []
+          },
+          {
+            "id": "final-week",
+            "title": "7. The final week: leave nothing undecided",
+            "paragraphs": [
+              "By the last week, every large item should already have a date attached to it. Keep the final days for small items, cleaning and the move-out inspection, and keep receipts and booking confirmations until after you have left.",
+              "If something falls through, contact your landlord or agent early rather than leaving items behind. Leaving furniture in the apartment without agreement can lead to removal charges deducted from your deposit."
+            ],
+            "bullets": [
+              "Booking confirmations for every collection and pickup",
+              "Disposal stickers attached, with the correct date and name details",
+              "A plan for items that cannot be collected before key return",
+              "Photos of the empty rooms at handover"
+            ],
+            "links": []
+          }
+        ]
+      },
+      "ja": {
+        "title": "日本を離れるときの家具処分：退去日から逆算する進め方",
+        "description": "帰国・転居で日本を離れるときの家具処分を、退去日から逆算して整理します。売る・譲るを先に、自治体の粗大ごみ、家電リサイクル、許可業者や保管の比較は期限で困る場合に。",
+        "lead": "日本を離れるときの家具処分は、買い物の問題ではなく日程の問題です。鍵を返す日から逆算し、無料・低コストの方法を先に使い、有料サービスは代替案として残します。",
+        "sections": [
+          {
+            "id": "timeline",
+            "title": "1. 退去日から逆算する",
+            "paragraphs": [
+              "出発日がおおよそ決まったら始めます。自治体の粗大ごみ予約も、買取査定も、譲渡の受け渡しも、相手の都合に左右され、最後の数日に収まるとは限りません。",
+              "目安は、8週間前に全体を把握し、4週間前に大きな物の売却・譲渡を終え、2週間前に自治体予約か代替案を確定し、最後の1週間は小物と掃除だけにすることです。"
+            ],
+            "bullets": [
+              "鍵を返す正確な日時",
+              "大きな物から：ベッド、ソファ、テーブル、冷蔵庫、洗濯機",
+              "送る・預ける・売る・譲る・処分するの仕分け",
+              "エレベーター予約など建物のルール"
+            ],
+            "links": []
+          },
+          {
+            "id": "sell-give",
+            "title": "2. まだ使える物は、まず売る・譲る",
+            "paragraphs": [
+              "状態のよい物は、連絡や受け渡しの時間があるうちのほうが渡しやすくなります。友人、同僚、コミュニティ、リサイクルショップを処分の前に試す価値があります。",
+              "状態・寸法・受け渡し場所を正直に伝え、期限を決めて、過ぎたら処分リストへ移します。ブランド品などは専門買取の対象になる場合がありますが、対象品目と本人確認を先に確認してください。"
+            ],
+            "bullets": [
+              "寸法と一緒に写真を撮る",
+              "搬出を相手に任せるかどうかを明記する",
+              "受け渡し期限と、処分の代替案を決める",
+              "買取で使える本人確認書類を確認する"
+            ],
+            "links": [
+              {
+                "label": "引っ越し前の不用品整理：売る・処分する・預けるの選び方",
+                "href": "/guides/moving-and-unwanted-items/"
+              }
+            ]
+          },
+          {
+            "id": "municipal",
+            "title": "3. 自治体の粗大ごみは早めに予約する",
+            "paragraphs": [
+              "売れない・譲れない家具は、自治体の粗大ごみ収集が低コストな方法です。品目・寸法・手数料・予約方法は市区町村ごとに違うため、住んでいる自治体の公式案内で確認してください。",
+              "予約した日に処理券を貼って指定場所へ出す形が一般的です。最速の予約日が退去日より後になる場合は、有料サービスを比べる前に期限のガイドを確認してください。"
+            ],
+            "bullets": [
+              "その品目が粗大ごみに当たるか",
+              "手数料と処理券の購入場所",
+              "予約可能な最速日と退去日の関係",
+              "出す場所と時間"
+            ],
+            "links": [
+              {
+                "label": "粗大ごみの予約が退去日に間に合わないときの選択肢",
+                "href": "/guides/oversized-garbage-move-out-deadline/"
+              }
+            ]
+          },
+          {
+            "id": "appliances",
+            "title": "4. 大型家電は別のルートで",
+            "paragraphs": [
+              "エアコン、テレビ、冷蔵庫・冷凍庫、洗濯機は、通常の粗大ごみではなく家電リサイクルの対象です。販売店や指定引取場所が関わり、リサイクル料金と運搬費用がかかる場合があります。",
+              "備え付けの家電は自分の物ではありません。予約の前に、大家・管理会社へ所有を確認してください。"
+            ],
+            "bullets": [
+              "自分の家電か、備え付けか",
+              "リサイクル料金と運搬費用",
+              "販売店引取りが使えるか",
+              "エアコン取り外しなどの工事が別に必要か"
+            ],
+            "links": []
+          },
+          {
+            "id": "paid-service",
+            "title": "5. 日程が合わない場合だけ、許可業者を比べる",
+            "paragraphs": [
+              "家庭ごみの回収には、自治体の一般廃棄物処理業許可または自治体の委託が関わります。産業廃棄物の許可や古物商許可だけでは家庭ごみ回収の根拠にならないため、住んでいる自治体での許可を確認してください。",
+              "期限・量・搬出が本当の問題である場合に、無料見積りを比べる選択肢があります。対応エリア外では申込できない場合があるため、先に確認してください。"
+            ],
+            "bullets": [
+              "保有する許可または自治体委託の内容",
+              "見積りに含まれる範囲（搬出・積込・処分費）",
+              "追加料金とキャンセルの条件",
+              "退去日に間に合う作業日かどうか"
+            ],
+            "links": []
+          },
+          {
+            "id": "storage",
+            "title": "6. 預けるのは、また使う物だけ",
+            "paragraphs": [
+              "日本に戻る可能性がある場合、買い直すと高い少数の物だけ保管する選択肢があります。月額ではなく保管期間全体の総額を比べ、使うか手放すかを決める日も決めてください。",
+              "スペースプラスは全国に約280店舗ありますが、空き状況や料金は店舗ごとに異なります。申込前に、近くの店舗で利用できるか確認してください。"
+            ],
+            "bullets": [
+              "初期費用を含む期間全体の総額",
+              "海外から取り出す方法と利用時間",
+              "支払いが止まった場合の扱い",
+              "見直し日：使う・送る・処分する"
+            ],
+            "links": []
+          },
+          {
+            "id": "final-week",
+            "title": "7. 最後の1週間は、未定を残さない",
+            "paragraphs": [
+              "最後の1週間には、大きな物のすべてに日付が付いている状態にします。残りは小物、掃除、退去立会いに使い、領収書や予約確認は出発後まで保管してください。",
+              "予定が崩れたら、物を残すのではなく、早めに大家・管理会社へ連絡してください。無断で家具を残すと、撤去費用が敷金から差し引かれる場合があります。"
+            ],
+            "bullets": [
+              "すべての回収・受け渡しの予約確認",
+              "処理券の貼付と日付・氏名の記入",
+              "鍵返却前に回収できない物の扱い",
+              "空室の写真"
+            ],
+            "links": []
+          }
+        ]
+      }
+    },
+    "furnishing": {
+      "en": {
+        "title": "Furnishing an Apartment in Tokyo: Rent, Buy Used, or Buy New?",
+        "description": "Furnishing an apartment in Tokyo without overbuying: match rent, used or new furniture to your length of stay, measure a small Japanese apartment, and plan delivery and the eventual exit.",
+        "lead": "Furnishing an apartment in Tokyo goes wrong in two directions: buying a full set for a short stay, or living on the floor for years because every purchase felt temporary. The length of your stay, the size of the rooms and your exit plan decide which route fits.",
+        "sections": [
+          {
+            "id": "stay",
+            "title": "1. Start with how long you will stay",
+            "paragraphs": [
+              "For a stay under a year, renting or buying a small number of used pieces usually keeps the total cost and the exit simple. For several years, a few well-chosen new pieces you use daily can be easier to live with than repeatedly replacing cheap ones.",
+              "Be honest about uncertainty. If your contract may be extended, choose pieces that still work if you move to a different apartment, and avoid furniture built for one exact wall."
+            ],
+            "bullets": [
+              "Expected stay: months, one to two years, or longer",
+              "Whether the apartment is furnished, partly furnished or empty",
+              "What you already own and will bring with you",
+              "How you will dispose of, sell or move each piece at the end"
+            ],
+            "links": []
+          },
+          {
+            "id": "measure",
+            "title": "2. Measure the apartment before any shopping",
+            "paragraphs": [
+              "Tokyo apartments are often smaller than the listings photos suggest. Measure each room, the entrance, corridor turns and elevator, and mark furniture footprints on the floor with tape before ordering.",
+              "Layout codes such as 1K and 1LDK and room sizes in jo need translating into metres before they mean anything for a sofa or bed. Our size guide explains the notation."
+            ],
+            "bullets": [
+              "Room dimensions in metres, not only jo",
+              "Door and elevator openings, and corridor turns",
+              "Where doors swing and where you walk every day",
+              "Package dimensions, not only assembled dimensions"
+            ],
+            "links": [
+              {
+                "label": "Japanese Apartment Sizes Explained: 1K, 1LDK, Jo and Square Metres",
+                "href": "/en/guides/japanese-apartment-sizes-explained/"
+              }
+            ]
+          },
+          {
+            "id": "rent",
+            "title": "3. When renting furniture makes sense",
+            "paragraphs": [
+              "Furniture rental can suit a fixed short stay, a first month while you decide, or a large item you need briefly. Compare the full contract total, including delivery, pickup, damage terms and what happens if you extend or end early.",
+              "Renting everything for a long stay can cost more than buying. Price the exact months you expect, not the headline monthly figure."
+            ],
+            "bullets": [
+              "Total for the full period, including delivery and pickup",
+              "Minimum contract period and early-ending terms",
+              "Damage, stain and repair charges",
+              "Whether items can be swapped if they do not fit"
+            ],
+            "links": []
+          },
+          {
+            "id": "used",
+            "title": "4. Buying used: check condition and carrying",
+            "paragraphs": [
+              "Secondhand shops and local listings can furnish a room for much less, especially for tables, shelves and chairs. The hidden costs are transport, cleaning and discovering damage after delivery, so inspect in person where possible and confirm who carries the item.",
+              "For mattresses and upholstered pieces, condition and hygiene are harder to judge. Decide your own line before you are standing in the shop."
+            ],
+            "bullets": [
+              "Dimensions measured by you, not only the listing",
+              "Damage, odours, missing parts and stability",
+              "Delivery or pickup cost and carrying help",
+              "Whether returns are accepted at all"
+            ],
+            "links": []
+          },
+          {
+            "id": "new",
+            "title": "5. Buying new: fewer, better-fitting pieces",
+            "paragraphs": [
+              "If you buy new, start with what you use every day: somewhere to sleep, sit, eat and work. A room does not need to be finished in one order, and living in it for a few weeks shows what is actually missing.",
+              "Our furniture buying guide compares where to shop in Japan, delivery categories, lead times and return terms, including what to ask when you do not speak Japanese."
+            ],
+            "bullets": [
+              "Daily-use pieces before decorative pieces",
+              "Delivery method: doorstep, room placement or assembly",
+              "Lead time compared with your move-in date",
+              "Cancellation and return terms before payment"
+            ],
+            "links": [
+              {
+                "label": "Where to Buy Quality Furniture in Japan",
+                "href": "/en/guides/where-to-buy-quality-furniture-in-japan/"
+              },
+              {
+                "label": "Starting a Home in Japan: What You Actually Need",
+                "href": "/en/guides/starting-a-home-in-japan/"
+              }
+            ]
+          },
+          {
+            "id": "budget",
+            "title": "6. Budget the whole plan, including the exit",
+            "paragraphs": [
+              "The real budget is purchase or rental, plus delivery, assembly, curtains and lighting, and eventually removal. A cheap large sofa that costs a lot to dispose of may not be cheap.",
+              "Keep a simple list with each item, its cost and its exit route. When you later leave Japan or move within Tokyo, that list becomes your disposal plan."
+            ],
+            "bullets": [
+              "Item, price, delivery and assembly charges",
+              "Expected years of use",
+              "Exit route: sell, give away, municipal disposal or storage",
+              "A reserve for removal costs on large pieces"
+            ],
+            "links": [
+              {
+                "label": "Leaving Japan: How to Dispose of Furniture Before You Move Out",
+                "href": "/en/guides/leaving-japan-furniture-disposal/"
+              }
+            ]
+          }
+        ]
+      },
+      "ja": {
+        "title": "東京で部屋を整える：レンタル・中古・新品の選び方",
+        "description": "東京の賃貸で家具を揃えるとき、滞在期間に合わせてレンタル・中古・新品を選ぶ方法。狭い部屋の採寸、配送、退去時の出口まで含めた総額の考え方を整理します。",
+        "lead": "東京で部屋を整えるときの失敗は二方向あります。短い滞在なのに一式買ってしまうことと、長く住むのに仮住まい感覚で床生活が続くことです。滞在期間、部屋の広さ、出口の計画で選び方が決まります。",
+        "sections": [
+          {
+            "id": "stay",
+            "title": "1. まず滞在期間から考える",
+            "paragraphs": [
+              "1年未満なら、レンタルか少数の家具で総額と出口を簡単に保つほうが合う場合が多いです。数年住むなら、毎日使う物を少数きちんと選ぶほうが、安い物を買い替えるより暮らしやすくなります。",
+              "延長する可能性がある場合は、別の部屋へ移っても使える物を選び、一つの壁に合わせた家具は避けてください。"
+            ],
+            "bullets": [
+              "滞在期間の見込み",
+              "家具付きか、空室か",
+              "すでに持っていて持ち込む物",
+              "終わりに売る・譲る・処分する出口"
+            ],
+            "links": []
+          },
+          {
+            "id": "measure",
+            "title": "2. 買う前に部屋を測る",
+            "paragraphs": [
+              "東京の部屋は写真より狭く感じることがあります。各部屋、玄関、廊下の曲がり角、エレベーターを測り、家具の footprint をテープで床に示してから注文してください。",
+              "1Kや1LDK、帖数表記は、メートルに直して初めてソファやベッドの判断に使えます。"
+            ],
+            "bullets": [
+              "帖数だけでなくメートルの寸法",
+              "ドアとエレベーターの開口、廊下の曲がり",
+              "ドアの開閉と日常の動線",
+              "組み立て後だけでなく梱包寸法"
+            ],
+            "links": [
+              {
+                "label": "日本の間取り表記：1K・1LDK・帖数・㎡の読み方",
+                "href": "/guides/japanese-apartment-sizes/"
+              }
+            ]
+          },
+          {
+            "id": "rent",
+            "title": "3. レンタルが合う場合",
+            "paragraphs": [
+              "期間が決まった短期滞在、決めるまでの最初の1か月、短期間だけ必要な大きな物にはレンタルが合う場合があります。配送・回収・破損条件・延長や途中解約を含めた総額を比べてください。",
+              "長期間すべてを借りると購入より高くなる場合があります。月額の見出しではなく、想定期間全体で計算してください。"
+            ],
+            "bullets": [
+              "配送・回収を含む期間全体の総額",
+              "最低契約期間と途中解約の条件",
+              "破損・汚れ・修理の費用",
+              "合わない場合の交換可否"
+            ],
+            "links": []
+          },
+          {
+            "id": "used",
+            "title": "4. 中古は状態と搬出を確認する",
+            "paragraphs": [
+              "リサイクルショップや地域の出品で、テーブル・棚・椅子は安く揃う場合があります。見えない費用は運搬、掃除、届いてから分かる傷です。可能な場合は実物を見て、誰が運ぶか確認してください。",
+              "マットレスや布張りは状態と衛生の判断が難しいため、店に行く前に自分の線を決めてください。"
+            ],
+            "bullets": [
+              "出品情報だけでなく自分で測った寸法",
+              "傷、におい、欠品、ぐらつき",
+              "配送・引き取り費用と搬出の手伝い",
+              "返品が可能かどうか"
+            ],
+            "links": []
+          },
+          {
+            "id": "new",
+            "title": "5. 新品は、少なく、合う物を",
+            "paragraphs": [
+              "新品を買うなら、寝る・座る・食べる・働くという毎日使う物から始めます。部屋は一度に完成させる必要はなく、数週間住むと本当に足りない物が見えてきます。",
+              "販売店比較、配送区分、納期、返品条件は家具購入ガイドで整理しています。"
+            ],
+            "bullets": [
+              "装飾より毎日使う物",
+              "配送方法：玄関渡し、設置、組み立て",
+              "入居日に合う納期",
+              "支払い前のキャンセル・返品条件"
+            ],
+            "links": [
+              {
+                "label": "日本で新生活を始める：最初に必要なもの、あとで選ぶもの",
+                "href": "/guides/starting-a-home/"
+              }
+            ]
+          },
+          {
+            "id": "budget",
+            "title": "6. 出口まで含めて予算を組む",
+            "paragraphs": [
+              "本当の予算は、購入またはレンタルに、配送、組み立て、カーテンや照明、そして最後の撤去まで含めたものです。処分費用の高い大きなソファは、安いとは限りません。",
+              "物ごとに費用と出口を一覧にしておくと、退去や引っ越しのときにそのまま処分計画になります。"
+            ],
+            "bullets": [
+              "物、価格、配送・組み立て費用",
+              "使う年数の見込み",
+              "出口：売る、譲る、自治体処分、保管",
+              "大きな物の撤去費用の予備"
+            ],
+            "links": [
+              {
+                "label": "日本を離れるときの家具処分：退去日から逆算する進め方",
+                "href": "/guides/leaving-japan-furniture-disposal/"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "sizes": {
+      "en": {
+        "title": "Japanese Apartment Sizes Explained: 1K, 1LDK, Jo and Square Metres",
+        "description": "Japanese apartment sizes explained for furniture planning: what 1K, 1DK and 1LDK mean, how jo and tatami sizes vary, and why square metres and measured rooms matter more than the layout code.",
+        "lead": "A Japanese listing that says 1LDK, 40 square metres, six-jo bedroom does not yet tell you whether your bed and desk fit. Translate the notation into metres, then measure the actual rooms before choosing furniture.",
+        "sections": [
+          {
+            "id": "codes",
+            "title": "1. Layout codes: rooms plus L, D and K",
+            "paragraphs": [
+              "The number counts separate rooms other than the living-dining-kitchen area. The letters describe that shared area: L is living, D is dining and K is kitchen. A 1K has one room plus a kitchen; a 1LDK has one separate room plus a living-dining-kitchen space.",
+              "The same code can cover quite different floor areas, and an LDK may be one open space rather than three distinct zones. Treat the code as a layout hint, not a size."
+            ],
+            "bullets": [
+              "1R: one room, often with a small kitchen area",
+              "1K: one room plus kitchen",
+              "1DK: one room plus dining-kitchen",
+              "1LDK: one room plus living-dining-kitchen"
+            ],
+            "links": []
+          },
+          {
+            "id": "jo",
+            "title": "2. Jo and tatami: useful, but not one fixed size",
+            "paragraphs": [
+              "Room sizes are often given in jo, the size of a tatami mat. A jo is commonly around 1.62 square metres in many listings, but tatami dimensions vary by region and building, so two six-jo rooms are not guaranteed to be identical.",
+              "Use jo to compare rooms within one listing, then ask for the floor plan with dimensions in metres before planning a bed, sofa or desk around it."
+            ],
+            "bullets": [
+              "Six jo is a common bedroom size, not a promise of exact metres",
+              "Western-style rooms may also be sized in jo",
+              "Ask for wall-to-wall dimensions in metres",
+              "Check where doors, closets and windows interrupt the walls"
+            ],
+            "links": []
+          },
+          {
+            "id": "sqm",
+            "title": "3. Square metres: total area is not usable area",
+            "paragraphs": [
+              "The advertised square metres usually describe the whole unit, including kitchen, bathroom, toilet, hallway and storage. A 40 square metre apartment does not give you a 40 square metre living space.",
+              "Compare the room-by-room sizes on the floor plan, and be careful with listings that round or measure differently. If the plan has no dimensions, ask the agent for them."
+            ],
+            "bullets": [
+              "Total unit area versus each room's area",
+              "Bathroom, toilet and hallway included in the total",
+              "Balcony usually excluded from the interior area",
+              "Ceiling height, which matters for tall shelves"
+            ],
+            "links": []
+          },
+          {
+            "id": "furniture",
+            "title": "4. What actually fits: plan in metres",
+            "paragraphs": [
+              "Mark the footprint of a bed, sofa or table on the floor with tape, then walk around it. Leave room for chair movement, door swings and the route to the kitchen and bathroom.",
+              "In a small Tokyo apartment, one piece that combines jobs, such as a dining table that is also a desk, can work better than separate pieces for each job. Measure the delivery route as carefully as the room."
+            ],
+            "bullets": [
+              "Bed size plus walking space on at least one side",
+              "Desk depth with a chair pulled out",
+              "Sofa depth, not only width",
+              "Entrance, corridor and elevator dimensions for delivery"
+            ],
+            "links": [
+              {
+                "label": "Furnishing an Apartment in Tokyo: Rent, Buy Used, or Buy New?",
+                "href": "/en/guides/furnishing-apartment-tokyo/"
+              }
+            ]
+          },
+          {
+            "id": "storage",
+            "title": "5. Storage and walls decide more than area",
+            "paragraphs": [
+              "A slightly smaller apartment with a proper closet can live better than a larger one with nowhere to put things. Check closet depth, shoe storage at the entrance, and whether walls can take hooks or shelves under your lease.",
+              "Count what you own before renting extra storage. Keeping fewer, better-chosen things is usually the cheaper first step."
+            ],
+            "bullets": [
+              "Closet size and whether hanging space is included",
+              "Entrance shoe storage",
+              "Lease rules for nails, hooks and wall shelves",
+              "Space for laundry drying, indoors or on the balcony"
+            ],
+            "links": []
+          },
+          {
+            "id": "questions",
+            "title": "6. Questions to ask before signing",
+            "paragraphs": [
+              "Ask for a dimensioned floor plan, the exact interior area, and whether the furniture in photos is included or only staging. Confirm delivery access for large items before you commit to buying them.",
+              "If you do not speak Japanese, ask which parts of the contract and move-in process can be explained in English, and get important conditions in writing."
+            ],
+            "bullets": [
+              "Dimensioned floor plan in metres",
+              "What furniture and appliances are included",
+              "Delivery access and elevator booking rules",
+              "Move-out cleaning and restoration conditions"
+            ],
+            "links": [
+              {
+                "label": "Starting a Home in Japan: What You Actually Need",
+                "href": "/en/guides/starting-a-home-in-japan/"
+              }
+            ]
+          }
+        ]
+      },
+      "ja": {
+        "title": "日本の間取り表記：1K・1LDK・帖数・㎡の読み方",
+        "description": "1K、1DK、1LDKの意味、帖数と畳の大きさの違い、㎡表示の見方を、家具選びに使える形で整理します。間取り記号より、メートルで測った部屋が大事です。",
+        "lead": "1LDK、40㎡、寝室6帖という表示だけでは、ベッドや机が入るか分かりません。表記をメートルに直し、実際の部屋を測ってから家具を選んでください。",
+        "sections": [
+          {
+            "id": "codes",
+            "title": "1. 間取り記号：部屋数とL・D・K",
+            "paragraphs": [
+              "数字はLDK以外の部屋数、文字は共用部分を表します。Lはリビング、Dはダイニング、Kはキッチンです。1Kは1部屋とキッチン、1LDKは1部屋とリビングダイニングキッチンです。",
+              "同じ記号でも広さはかなり違い、LDKが一つの空間である場合もあります。記号は間取りの目安で、広さそのものではありません。"
+            ],
+            "bullets": [
+              "1R：1部屋、小さなキッチン付きが多い",
+              "1K：1部屋とキッチン",
+              "1DK：1部屋とダイニングキッチン",
+              "1LDK：1部屋とリビングダイニングキッチン"
+            ],
+            "links": []
+          },
+          {
+            "id": "jo",
+            "title": "2. 帖数と畳：便利だが一律ではない",
+            "paragraphs": [
+              "部屋の広さは畳1枚分の帖数で示されることがあります。1帖は約1.62㎡とされる場合が多いですが、畳の寸法は地域や建物で違うため、同じ6帖でも同一とは限りません。",
+              "帖数は同じ物件内の比較に使い、ベッドや机を置く前に、メートル寸法入りの間取り図を確認してください。"
+            ],
+            "bullets": [
+              "6帖は一般的な寝室の目安で、正確なメートルではない",
+              "洋室も帖数で示される場合がある",
+              "壁から壁までのメートル寸法を確認する",
+              "ドア、収納、窓で使えない壁を確認する"
+            ],
+            "links": []
+          },
+          {
+            "id": "sqm",
+            "title": "3. ㎡表示：全体と使える広さは違う",
+            "paragraphs": [
+              "表示される㎡は通常、キッチン、浴室、トイレ、廊下、収納を含む住戸全体です。40㎡の部屋に40㎡の居住空間があるわけではありません。",
+              "間取り図の部屋ごとの広さを比べ、寸法がない場合は不動産会社に確認してください。"
+            ],
+            "bullets": [
+              "住戸全体と各部屋の広さ",
+              "浴室、トイレ、廊下も全体に含まれる",
+              "バルコニーは室内面積に含まれないことが多い",
+              "高い棚に関わる天井高"
+            ],
+            "links": []
+          },
+          {
+            "id": "furniture",
+            "title": "4. 何が入るかはメートルで計画する",
+            "paragraphs": [
+              "ベッド、ソファ、テーブルの footprint をテープで床に示し、周りを歩いてみてください。椅子の動き、ドアの開閉、キッチンや浴室への動線を残します。",
+              "狭い部屋では、ダイニングテーブルが机も兼ねるような、役割を兼ねる家具が合う場合があります。搬入経路も部屋と同じくらい測ってください。"
+            ],
+            "bullets": [
+              "ベッドと、少なくとも片側の歩く空間",
+              "椅子を引いた状態の机の奥行き",
+              "ソファは幅だけでなく奥行き",
+              "搬入のための玄関、廊下、エレベーター寸法"
+            ],
+            "links": [
+              {
+                "label": "東京で部屋を整える：レンタル・中古・新品の選び方",
+                "href": "/guides/furnishing-apartment-tokyo/"
+              }
+            ]
+          },
+          {
+            "id": "storage",
+            "title": "5. 広さより収納と壁が効く",
+            "paragraphs": [
+              "少し狭くても収納のある部屋のほうが、広くて置き場所のない部屋より暮らしやすい場合があります。クローゼットの奥行き、玄関の靴収納、賃貸契約で壁にフックや棚を付けられるか確認してください。",
+              "外部収納を借りる前に、持っている物を数えてください。少なく、よく選ぶことが安い第一歩です。"
+            ],
+            "bullets": [
+              "クローゼットの大きさとハンガー空間",
+              "玄関の靴収納",
+              "釘、フック、壁棚に関する契約条件",
+              "洗濯物を干す場所"
+            ],
+            "links": []
+          },
+          {
+            "id": "questions",
+            "title": "6. 契約前に聞くこと",
+            "paragraphs": [
+              "寸法入りの間取り図、正確な室内面積、写真の家具が含まれるのか演出なのかを確認してください。大きな家具を買う前に搬入可否も確認します。",
+              "重要な条件は書面で残してください。"
+            ],
+            "bullets": [
+              "メートル寸法入りの間取り図",
+              "含まれる家具・家電",
+              "搬入経路とエレベーター予約のルール",
+              "退去時の清掃・原状回復条件"
+            ],
+            "links": [
+              {
+                "label": "日本で新生活を始める：最初に必要なもの、あとで選ぶもの",
+                "href": "/guides/starting-a-home/"
+              }
+            ]
+          }
+        ]
+      }
     }
   },
   "products": {
@@ -844,6 +1548,9 @@
       "true-towel-classic-sugoi-face-towel",
       "hiorie-hotel-big-face-towel"
     ],
-    "oversized": []
+    "oversized": [],
+    "leaving": [],
+    "furnishing": [],
+    "sizes": []
   }
 }

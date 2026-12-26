@@ -59,3 +59,23 @@ test('home retains four featured records, direct goal links, copy-first mobile a
 });
 
 test("preserve all 24 product records, issued advertising and audit rules against the integration baseline",()=>{const baseline={"src/data/products.ts":"aa505c55702b67765fec4537c2d70e6c13b59ebd970de7b1966855a7bd5495a4","src/data/products-en.ts":"31c5fc4a44d1649eea0ce740b5ba90405b40ab5c6b29c00be3e7921e2301f19e","src/data/audit-services.ts":"63a1597a91c7f6b117cf4aa75f0a4d7b9706a26d11744e86f365f04474c815fb","src/lib/audit.ts":"dc43bc3090258ec4b2faa535ea167b0e865bbaeecf71596d0e175c61101ad102","src/i18n/audit.ts":"8e5eda1ce9c06cd5a8ee5b78439205e5ac380c657e5ba9dbc728bc19db35b3ca"};for(const [file,hash] of Object.entries(baseline)){assert.equal(createHash("sha256").update(readFileSync(file,"utf8").replace(/\r\n/g,"\n")).digest("hex"),hash,file);}});
+
+test('English search guides for leaving Japan, furnishing in Tokyo and apartment sizes are published with approved links only',()=>{
+ const {ReaderGuide}=load('src/components/reader-guide.tsx');
+ assert.equal(guideRoutes.leaving.en,'/en/guides/leaving-japan-furniture-disposal/');
+ assert.equal(guideRoutes.furnishing.en,'/en/guides/furnishing-apartment-tokyo/');
+ assert.equal(guideRoutes.sizes.en,'/en/guides/japanese-apartment-sizes-explained/');
+ assert.match(readerGuides.leaving.en.title,/Leaving Japan/);
+ assert.match(readerGuides.furnishing.en.title,/Furnishing an Apartment in Tokyo/);
+ assert.match(readerGuides.sizes.en.title,/Japanese Apartment Sizes Explained/);
+ for(const locale of ['ja','en'] as const){
+  const leaving=renderToStaticMarkup(createElement(ReaderGuide,{guideKey:'leaving',locale}));
+  assert.ok(leaving.includes('PR'));assert.ok(leaving.includes('4BIW0A+FP0DV6'));assert.ok(leaving.includes('4BIYD0+C2MGDU'));
+  for(const unpublished of ['ハローストレージ','minikura','おそうじニコッと','最安'])assert.ok(!leaving.includes(unpublished),unpublished);
+  if(locale==='en')assert.ok(leaving.includes('Japanese-language application process'));
+  const furnishing=renderToStaticMarkup(createElement(ReaderGuide,{guideKey:'furnishing',locale}));
+  assert.ok(furnishing.includes(guideRoutes.sizes[locale]));assert.ok(furnishing.includes(guideRoutes.leaving[locale]));
+  const sizes=renderToStaticMarkup(createElement(ReaderGuide,{guideKey:'sizes',locale}));
+  assert.ok(sizes.includes(guideRoutes.furnishing[locale]));
+ }
+});

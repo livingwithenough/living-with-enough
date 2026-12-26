@@ -14,5 +14,17 @@
   "oversized": {
     "ja": "/guides/oversized-garbage-move-out-deadline/",
     "en": "/en/guides/oversized-garbage-move-out-deadline/"
+  },
+  "leaving": {
+    "ja": "/guides/leaving-japan-furniture-disposal/",
+    "en": "/en/guides/leaving-japan-furniture-disposal/"
+  },
+  "furnishing": {
+    "ja": "/guides/furnishing-apartment-tokyo/",
+    "en": "/en/guides/furnishing-apartment-tokyo/"
+  },
+  "sizes": {
+    "ja": "/guides/japanese-apartment-sizes/",
+    "en": "/en/guides/japanese-apartment-sizes-explained/"
   }
 }
