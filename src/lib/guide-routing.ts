@@ -7,5 +7,6 @@ export function guideSwitchDestination(path:string,target:Locale) {
  if(['/guides','/guides/','/en/guides','/en/guides/'].includes(path))return target==='en'?'/en/guides/':'/guides/';
  if(path.startsWith('/guides'))return '/en/';
  if(path.startsWith('/en/guides/'))return '/';
+ if(normalized==='/en/home-setup-service/')return target==='en'?normalized:'/';
  return languageAlternate(path,target);
 }
